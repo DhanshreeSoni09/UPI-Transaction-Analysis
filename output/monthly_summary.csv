@@ -1,0 +1,400 @@
+report_month,transaction_type,sender_state,merchant_category,total_transactions,successful_txn,failed_txn,success_rate_pct,total_amount_inr,avg_amount_inr,fraud_count,fraud_rate_pct
+June      2024,P2M,Maharashtra,Shopping,145,138,7,95.17,435488.0,3155.71,0,0.0
+June      2024,P2P,Maharashtra,Shopping,149,146,3,97.99,389846.0,2670.18,0,0.0
+June      2024,P2P,Karnataka,Shopping,117,113,4,96.58,352062.0,3115.59,0,0.0
+June      2024,P2P,Uttar Pradesh,Shopping,128,120,8,93.75,346650.0,2888.75,0,0.0
+June      2024,P2P,Maharashtra,Grocery,259,244,15,94.21,284895.0,1167.6,0,0.0
+June      2024,P2M,Uttar Pradesh,Shopping,105,104,1,99.05,284660.0,2737.12,0,0.0
+June      2024,P2P,Delhi,Shopping,126,118,8,93.65,283503.0,2402.57,0,0.0
+June      2024,P2P,Telangana,Shopping,101,98,3,97.03,258492.0,2637.67,0,0.0
+June      2024,P2P,Uttar Pradesh,Grocery,223,213,10,95.52,257908.0,1210.84,0,0.0
+June      2024,P2P,Karnataka,Utilities,102,99,3,97.06,252732.0,2552.85,0,0.0
+June      2024,P2P,Karnataka,Grocery,208,198,10,95.19,248986.0,1257.51,0,0.0
+June      2024,P2P,Tamil Nadu,Shopping,99,89,10,89.9,244670.0,2749.1,0,0.0
+June      2024,P2M,Karnataka,Shopping,101,97,4,96.04,239238.0,2466.37,0,0.0
+June      2024,P2P,Gujarat,Shopping,105,100,5,95.24,237494.0,2374.94,0,0.0
+June      2024,P2P,Maharashtra,Utilities,96,92,4,95.83,235920.0,2564.35,0,0.0
+June      2024,P2M,Maharashtra,Grocery,222,209,13,94.14,233759.0,1118.46,0,0.0
+June      2024,P2P,Uttar Pradesh,Education,43,42,1,97.67,229761.0,5470.5,0,0.0
+June      2024,P2M,Delhi,Shopping,102,94,8,92.16,219468.0,2334.77,0,0.0
+June      2024,P2M,Telangana,Shopping,78,75,3,96.15,212094.0,2827.92,1,1.28
+June      2024,P2P,Delhi,Grocery,198,183,15,92.42,212005.0,1158.5,0,0.0
+June      2024,P2P,Uttar Pradesh,Utilities,100,94,6,94.0,211047.0,2245.18,0,0.0
+June      2024,P2P,Tamil Nadu,Grocery,206,194,12,94.17,208272.0,1073.57,0,0.0
+June      2024,P2P,Andhra Pradesh,Shopping,93,85,8,91.4,205048.0,2412.33,0,0.0
+June      2024,P2P,West Bengal,Shopping,92,86,6,93.48,200592.0,2332.47,0,0.0
+June      2024,P2M,Maharashtra,Utilities,102,99,3,97.06,198909.0,2009.18,0,0.0
+June      2024,P2M,Andhra Pradesh,Shopping,68,64,4,94.12,198194.0,3096.78,0,0.0
+June      2024,P2M,Telangana,Education,26,25,1,96.15,197418.0,7896.72,0,0.0
+June      2024,P2M,Uttar Pradesh,Grocery,162,152,10,93.83,197112.0,1296.79,0,0.0
+June      2024,P2M,Karnataka,Grocery,181,175,6,96.69,192289.0,1098.79,0,0.0
+June      2024,P2P,Andhra Pradesh,Grocery,172,163,9,94.77,191903.0,1177.32,0,0.0
+June      2024,P2P,Karnataka,Education,35,33,2,94.29,186892.0,5663.39,0,0.0
+June      2024,P2P,Uttar Pradesh,Fuel,131,118,13,90.08,184158.0,1560.66,0,0.0
+June      2024,P2M,Tamil Nadu,Utilities,75,71,4,94.67,182307.0,2567.7,0,0.0
+June      2024,P2M,Tamil Nadu,Shopping,76,71,5,93.42,181780.0,2560.28,0,0.0
+June      2024,P2M,Andhra Pradesh,Utilities,67,64,3,95.52,180022.0,2812.84,0,0.0
+June      2024,P2P,Telangana,Grocery,166,159,7,95.78,179530.0,1129.12,1,0.6
+June      2024,P2P,Delhi,Utilities,87,81,6,93.1,177847.0,2195.64,0,0.0
+June      2024,P2M,Gujarat,Shopping,88,85,3,96.59,177801.0,2091.78,0,0.0
+June      2024,P2M,Telangana,Grocery,157,146,11,92.99,175425.0,1201.54,1,0.64
+June      2024,P2P,Gujarat,Grocery,157,144,13,91.72,174368.0,1210.89,0,0.0
+June      2024,P2P,Tamil Nadu,Education,24,23,1,95.83,172204.0,7487.13,0,0.0
+June      2024,P2P,Rajasthan,Shopping,93,84,9,90.32,171676.0,2043.76,0,0.0
+June      2024,P2P,Maharashtra,Fuel,123,117,6,95.12,170995.0,1461.5,0,0.0
+June      2024,P2M,Karnataka,Utilities,82,79,3,96.34,170572.0,2159.14,0,0.0
+June      2024,P2P,Rajasthan,Utilities,58,55,3,94.83,169415.0,3080.27,0,0.0
+June      2024,P2P,Karnataka,Fuel,106,104,2,98.11,166345.0,1599.47,1,0.94
+June      2024,P2P,Delhi,Fuel,100,93,7,93.0,165027.0,1774.48,0,0.0
+June      2024,P2P,Tamil Nadu,Utilities,89,85,4,95.51,162959.0,1917.16,0,0.0
+June      2024,P2M,Uttar Pradesh,Utilities,77,75,2,97.4,160540.0,2140.53,0,0.0
+June      2024,P2M,Maharashtra,Fuel,115,110,5,95.65,159701.0,1451.83,0,0.0
+June      2024,P2P,Rajasthan,Grocery,150,142,8,94.67,159598.0,1123.93,1,0.67
+June      2024,P2M,Tamil Nadu,Grocery,136,131,5,96.32,156739.0,1196.48,0,0.0
+June      2024,Bill Payment,Maharashtra,Shopping,66,62,4,93.94,153074.0,2468.94,0,0.0
+June      2024,P2M,Delhi,Grocery,132,125,7,94.7,153040.0,1224.32,0,0.0
+June      2024,P2M,Maharashtra,Education,39,35,4,89.74,151887.0,4339.63,0,0.0
+June      2024,P2P,Telangana,Utilities,67,64,3,95.52,149893.0,2342.08,0,0.0
+June      2024,P2M,West Bengal,Shopping,72,69,3,95.83,149773.0,2170.62,1,1.39
+June      2024,P2P,West Bengal,Grocery,142,139,3,97.89,148091.0,1065.4,0,0.0
+June      2024,P2M,Gujarat,Grocery,136,130,6,95.59,148020.0,1138.62,1,0.74
+June      2024,P2M,Uttar Pradesh,Education,29,28,1,96.55,146139.0,5219.25,0,0.0
+June      2024,P2P,Maharashtra,Education,38,35,3,92.11,144305.0,4123.0,1,2.63
+June      2024,P2M,Gujarat,Utilities,64,60,4,93.75,144224.0,2403.73,0,0.0
+June      2024,P2P,Andhra Pradesh,Education,26,24,2,92.31,144069.0,6002.88,0,0.0
+June      2024,P2P,West Bengal,Utilities,63,59,4,93.65,143802.0,2437.32,0,0.0
+June      2024,P2M,Rajasthan,Utilities,64,62,2,96.88,139317.0,2247.05,0,0.0
+June      2024,P2M,Telangana,Utilities,57,54,3,94.74,138949.0,2573.13,0,0.0
+June      2024,P2M,Uttar Pradesh,Fuel,100,94,6,94.0,138742.0,1475.98,0,0.0
+June      2024,P2M,Andhra Pradesh,Grocery,129,125,4,96.9,138664.0,1109.31,1,0.78
+June      2024,P2M,West Bengal,Grocery,120,117,3,97.5,134681.0,1151.12,0,0.0
+June      2024,P2M,Rajasthan,Shopping,69,65,4,94.2,133307.0,2050.88,0,0.0
+June      2024,P2M,Karnataka,Education,31,29,2,93.55,131178.0,4523.38,0,0.0
+June      2024,P2P,Andhra Pradesh,Fuel,76,73,3,96.05,127242.0,1743.04,0,0.0
+June      2024,P2P,Andhra Pradesh,Utilities,52,50,2,96.15,125867.0,2517.34,0,0.0
+June      2024,P2M,Karnataka,Fuel,84,81,3,96.43,125227.0,1546.01,0,0.0
+June      2024,P2M,Tamil Nadu,Education,26,24,2,92.31,125114.0,5213.08,0,0.0
+June      2024,P2P,Telangana,Fuel,83,80,3,96.39,124703.0,1558.79,0,0.0
+June      2024,P2M,Rajasthan,Grocery,117,112,5,95.73,123364.0,1101.46,0,0.0
+June      2024,P2M,Delhi,Utilities,54,52,2,96.3,121034.0,2327.58,0,0.0
+June      2024,P2P,Gujarat,Utilities,57,55,2,96.49,119507.0,2172.85,0,0.0
+June      2024,P2M,Delhi,Fuel,80,78,2,97.5,114884.0,1472.87,0,0.0
+June      2024,P2M,Tamil Nadu,Fuel,79,75,4,94.94,112924.0,1505.65,1,1.27
+June      2024,Bill Payment,Karnataka,Shopping,48,48,0,100.0,111604.0,2325.08,0,0.0
+June      2024,P2P,Rajasthan,Fuel,71,69,2,97.18,111376.0,1614.14,0,0.0
+June      2024,P2M,West Bengal,Utilities,51,51,0,100.0,110852.0,2173.57,0,0.0
+June      2024,P2P,West Bengal,Fuel,78,75,3,96.15,109750.0,1463.33,0,0.0
+June      2024,P2P,Maharashtra,Other,133,127,6,95.49,103279.0,813.22,0,0.0
+June      2024,Bill Payment,Uttar Pradesh,Shopping,39,39,0,100.0,103234.0,2647.03,0,0.0
+June      2024,P2P,Telangana,Education,24,23,1,95.83,102630.0,4462.17,0,0.0
+June      2024,P2P,Tamil Nadu,Fuel,81,78,3,96.3,98947.0,1268.55,0,0.0
+June      2024,Bill Payment,Maharashtra,Grocery,87,85,2,97.7,97100.0,1142.35,0,0.0
+June      2024,P2P,Rajasthan,Education,16,15,1,93.75,96560.0,6437.33,0,0.0
+June      2024,P2M,Telangana,Fuel,67,62,5,92.54,96317.0,1553.5,0,0.0
+June      2024,P2M,Maharashtra,Food,171,166,5,97.08,94713.0,570.56,0,0.0
+June      2024,P2M,Rajasthan,Education,22,21,1,95.45,93221.0,4439.1,0,0.0
+June      2024,Bill Payment,Karnataka,Grocery,84,80,4,95.24,93094.0,1163.68,1,1.19
+June      2024,P2P,Maharashtra,Food,188,177,11,94.15,92232.0,521.08,0,0.0
+June      2024,P2M,Delhi,Education,18,17,1,94.44,92223.0,5424.88,0,0.0
+June      2024,P2P,Delhi,Education,30,26,4,86.67,92194.0,3545.92,0,0.0
+June      2024,P2P,Tamil Nadu,Food,156,150,6,96.15,90408.0,602.72,1,0.64
+June      2024,P2M,Gujarat,Fuel,61,58,3,95.08,89303.0,1539.71,0,0.0
+June      2024,P2M,Gujarat,Education,12,11,1,91.67,89255.0,8114.09,0,0.0
+June      2024,P2P,Uttar Pradesh,Food,174,172,2,98.85,88327.0,513.53,0,0.0
+June      2024,Bill Payment,Tamil Nadu,Shopping,43,42,1,97.67,88204.0,2100.1,0,0.0
+June      2024,Bill Payment,Uttar Pradesh,Grocery,74,72,2,97.3,87344.0,1213.11,0,0.0
+June      2024,P2M,West Bengal,Fuel,57,55,2,96.49,85774.0,1559.53,0,0.0
+June      2024,P2P,Karnataka,Other,114,109,5,95.61,85140.0,781.1,0,0.0
+June      2024,P2M,West Bengal,Education,16,16,0,100.0,84098.0,5256.13,0,0.0
+June      2024,P2P,Delhi,Food,157,151,6,96.18,83837.0,555.21,0,0.0
+June      2024,Bill Payment,Rajasthan,Shopping,42,40,2,95.24,83588.0,2089.7,0,0.0
+June      2024,P2P,Gujarat,Fuel,62,59,3,95.16,83313.0,1412.08,0,0.0
+June      2024,P2M,Maharashtra,Other,101,96,5,95.05,82610.0,860.52,0,0.0
+June      2024,Bill Payment,Uttar Pradesh,Utilities,34,31,3,91.18,82124.0,2649.16,0,0.0
+June      2024,P2M,Rajasthan,Fuel,53,50,3,94.34,79273.0,1585.46,0,0.0
+June      2024,P2M,Andhra Pradesh,Fuel,54,48,6,88.89,78821.0,1642.1,0,0.0
+June      2024,P2P,Delhi,Other,86,84,2,97.67,78480.0,934.29,0,0.0
+June      2024,Bill Payment,Delhi,Shopping,35,33,2,94.29,77371.0,2344.58,0,0.0
+June      2024,Bill Payment,Gujarat,Utilities,24,24,0,100.0,76968.0,3207.0,0,0.0
+June      2024,Bill Payment,Telangana,Shopping,34,34,0,100.0,75945.0,2233.68,0,0.0
+June      2024,P2M,Andhra Pradesh,Education,21,20,1,95.24,75011.0,3750.55,0,0.0
+June      2024,P2P,Uttar Pradesh,Other,107,100,7,93.46,74626.0,746.26,0,0.0
+June      2024,P2P,Telangana,Other,84,79,5,94.05,72580.0,918.73,0,0.0
+June      2024,P2P,Andhra Pradesh,Other,91,88,3,96.7,71422.0,811.61,0,0.0
+June      2024,Bill Payment,Tamil Nadu,Grocery,61,57,4,93.44,71098.0,1247.33,0,0.0
+June      2024,Bill Payment,Rajasthan,Grocery,58,51,7,87.93,70242.0,1377.29,0,0.0
+June      2024,P2P,Telangana,Food,116,110,6,94.83,68954.0,626.85,1,0.86
+June      2024,P2P,Rajasthan,Other,72,68,4,94.44,67542.0,993.26,1,1.39
+June      2024,Bill Payment,West Bengal,Shopping,29,27,2,93.1,67369.0,2495.15,0,0.0
+June      2024,Bill Payment,Delhi,Grocery,59,56,3,94.92,66195.0,1182.05,0,0.0
+June      2024,Bill Payment,Gujarat,Shopping,22,21,1,95.45,65896.0,3137.9,0,0.0
+June      2024,Bill Payment,Karnataka,Fuel,45,44,1,97.78,65788.0,1495.18,0,0.0
+June      2024,P2P,Karnataka,Food,158,148,10,93.67,65760.0,444.32,1,0.63
+June      2024,Bill Payment,Maharashtra,Utilities,33,31,2,93.94,65568.0,2115.1,0,0.0
+June      2024,Bill Payment,Gujarat,Grocery,57,53,4,92.98,64275.0,1212.74,0,0.0
+June      2024,Bill Payment,Tamil Nadu,Education,11,11,0,100.0,64002.0,5818.36,0,0.0
+June      2024,P2M,Tamil Nadu,Other,73,67,6,91.78,63545.0,948.43,1,1.37
+June      2024,Bill Payment,Telangana,Grocery,48,46,2,95.83,62986.0,1369.26,0,0.0
+June      2024,P2P,Gujarat,Food,110,107,3,97.27,62939.0,588.21,1,0.91
+June      2024,P2M,Karnataka,Other,86,84,2,97.67,62576.0,744.95,0,0.0
+June      2024,Bill Payment,Uttar Pradesh,Fuel,36,35,1,97.22,62538.0,1786.8,0,0.0
+June      2024,P2P,Tamil Nadu,Other,85,82,3,96.47,62058.0,756.8,0,0.0
+June      2024,P2M,Karnataka,Food,126,117,9,92.86,61277.0,523.74,1,0.79
+June      2024,P2M,Delhi,Food,111,108,3,97.3,59685.0,552.64,1,0.9
+June      2024,Bill Payment,Andhra Pradesh,Shopping,28,26,2,92.86,59536.0,2289.85,0,0.0
+June      2024,Bill Payment,Andhra Pradesh,Grocery,48,46,2,95.83,58197.0,1265.15,0,0.0
+June      2024,Bill Payment,Maharashtra,Fuel,47,47,0,100.0,58021.0,1234.49,0,0.0
+June      2024,Bill Payment,Karnataka,Utilities,24,23,1,95.83,56968.0,2476.87,0,0.0
+June      2024,Bill Payment,Rajasthan,Utilities,30,27,3,90.0,56916.0,2108.0,0,0.0
+June      2024,P2M,Rajasthan,Food,99,95,4,95.96,56678.0,596.61,1,1.01
+June      2024,P2P,Andhra Pradesh,Food,105,98,7,93.33,56639.0,577.95,0,0.0
+June      2024,P2P,Gujarat,Other,63,59,4,93.65,56395.0,955.85,0,0.0
+June      2024,P2P,Rajasthan,Food,113,104,9,92.04,56306.0,541.4,0,0.0
+June      2024,P2P,West Bengal,Other,70,67,3,95.71,55434.0,827.37,0,0.0
+June      2024,P2M,Uttar Pradesh,Food,109,101,8,92.66,55237.0,546.9,0,0.0
+June      2024,P2M,Uttar Pradesh,Other,72,63,9,87.5,54147.0,859.48,0,0.0
+June      2024,P2P,West Bengal,Food,104,98,6,94.23,53915.0,550.15,0,0.0
+June      2024,P2M,Delhi,Other,82,77,5,93.9,53555.0,695.52,0,0.0
+June      2024,Bill Payment,Delhi,Utilities,30,28,2,93.33,53472.0,1909.71,0,0.0
+June      2024,Bill Payment,West Bengal,Grocery,49,45,4,91.84,53018.0,1178.18,0,0.0
+June      2024,Bill Payment,West Bengal,Utilities,27,23,4,85.19,52275.0,2272.83,0,0.0
+June      2024,Bill Payment,Delhi,Education,14,12,2,85.71,50451.0,4204.25,0,0.0
+June      2024,P2M,West Bengal,Food,94,91,3,96.81,49910.0,548.46,0,0.0
+June      2024,Bill Payment,Andhra Pradesh,Education,11,9,2,81.82,49611.0,5512.33,0,0.0
+June      2024,Bill Payment,West Bengal,Fuel,29,28,1,96.55,48132.0,1719.0,0,0.0
+June      2024,Recharge,West Bengal,Shopping,14,12,2,85.71,47746.0,3978.83,0,0.0
+June      2024,P2M,Telangana,Other,59,57,2,96.61,47741.0,837.56,0,0.0
+June      2024,P2M,Gujarat,Other,60,56,4,93.33,47049.0,840.16,0,0.0
+June      2024,Bill Payment,Tamil Nadu,Fuel,34,33,1,97.06,46224.0,1400.73,0,0.0
+June      2024,P2M,Tamil Nadu,Food,88,83,5,94.32,45925.0,553.31,0,0.0
+June      2024,Bill Payment,Uttar Pradesh,Education,12,11,1,91.67,45639.0,4149.0,0,0.0
+June      2024,Bill Payment,Andhra Pradesh,Fuel,26,24,2,92.31,45290.0,1887.08,0,0.0
+June      2024,P2M,Gujarat,Food,90,87,3,96.67,45221.0,519.78,0,0.0
+June      2024,Bill Payment,Telangana,Utilities,22,21,1,95.45,45050.0,2145.24,0,0.0
+June      2024,P2M,Telangana,Food,81,76,5,93.83,43944.0,578.21,0,0.0
+June      2024,P2P,Gujarat,Education,14,13,1,92.86,43067.0,3312.85,0,0.0
+June      2024,Recharge,Telangana,Shopping,13,12,1,92.31,41742.0,3478.5,0,0.0
+June      2024,Bill Payment,Andhra Pradesh,Utilities,26,26,0,100.0,41361.0,1590.81,0,0.0
+June      2024,Bill Payment,Gujarat,Fuel,31,31,0,100.0,40632.0,1310.71,0,0.0
+June      2024,P2M,West Bengal,Other,55,50,5,90.91,40365.0,807.3,0,0.0
+June      2024,Bill Payment,Karnataka,Other,38,38,0,100.0,39464.0,1038.53,1,2.63
+June      2024,P2P,Maharashtra,Entertainment,101,97,4,96.04,39448.0,406.68,0,0.0
+June      2024,P2M,Andhra Pradesh,Other,52,52,0,100.0,39165.0,753.17,0,0.0
+June      2024,P2M,Rajasthan,Other,58,57,1,98.28,39063.0,685.32,0,0.0
+June      2024,Recharge,Maharashtra,Grocery,33,29,4,87.88,38403.0,1324.24,0,0.0
+June      2024,Bill Payment,Maharashtra,Other,47,43,4,91.49,38272.0,890.05,0,0.0
+June      2024,Bill Payment,Delhi,Fuel,23,22,1,95.65,37244.0,1692.91,0,0.0
+June      2024,P2M,Andhra Pradesh,Food,82,81,1,98.78,36858.0,455.04,0,0.0
+June      2024,P2M,Maharashtra,Healthcare,53,49,4,92.45,36566.0,746.24,0,0.0
+June      2024,Bill Payment,Tamil Nadu,Utilities,32,27,5,84.38,36147.0,1338.78,0,0.0
+June      2024,P2M,Maharashtra,Entertainment,86,83,3,96.51,35586.0,428.75,0,0.0
+June      2024,Recharge,Maharashtra,Shopping,19,19,0,100.0,34701.0,1826.37,0,0.0
+June      2024,P2P,Delhi,Healthcare,62,59,3,95.16,34487.0,584.53,0,0.0
+June      2024,P2P,Uttar Pradesh,Entertainment,89,82,7,92.13,33977.0,414.35,0,0.0
+June      2024,Recharge,Gujarat,Grocery,20,20,0,100.0,33946.0,1697.3,0,0.0
+June      2024,P2P,West Bengal,Education,14,13,1,92.86,33678.0,2590.62,0,0.0
+June      2024,P2P,Karnataka,Transport,98,94,4,95.92,33555.0,356.97,1,1.02
+June      2024,P2P,Karnataka,Healthcare,65,62,3,95.38,32940.0,531.29,0,0.0
+June      2024,Bill Payment,Karnataka,Education,9,9,0,100.0,32924.0,3658.22,0,0.0
+June      2024,P2P,Delhi,Entertainment,77,69,8,89.61,32914.0,477.01,0,0.0
+June      2024,P2P,Tamil Nadu,Entertainment,89,84,5,94.38,32911.0,391.8,0,0.0
+June      2024,Bill Payment,Maharashtra,Food,68,65,3,95.59,32805.0,504.69,0,0.0
+June      2024,P2M,Tamil Nadu,Healthcare,47,46,1,97.87,31994.0,695.52,0,0.0
+June      2024,Bill Payment,Rajasthan,Education,4,4,0,100.0,31959.0,7989.75,1,25.0
+June      2024,P2P,Maharashtra,Healthcare,64,61,3,95.31,31718.0,519.97,0,0.0
+June      2024,Recharge,West Bengal,Grocery,23,21,2,91.3,31700.0,1509.52,0,0.0
+June      2024,Bill Payment,Telangana,Fuel,21,20,1,95.24,31462.0,1573.1,0,0.0
+June      2024,Bill Payment,Tamil Nadu,Other,34,30,4,88.24,31243.0,1041.43,0,0.0
+June      2024,P2M,Uttar Pradesh,Healthcare,49,44,5,89.8,30892.0,702.09,0,0.0
+June      2024,Recharge,Karnataka,Shopping,13,12,1,92.31,30047.0,2503.92,0,0.0
+June      2024,Recharge,Maharashtra,Utilities,17,17,0,100.0,29921.0,1760.06,0,0.0
+June      2024,Bill Payment,Uttar Pradesh,Food,63,61,2,96.83,29557.0,484.54,0,0.0
+June      2024,Recharge,Delhi,Utilities,10,10,0,100.0,29474.0,2947.4,0,0.0
+June      2024,P2M,Rajasthan,Healthcare,35,34,1,97.14,29441.0,865.91,0,0.0
+June      2024,Recharge,Uttar Pradesh,Utilities,12,12,0,100.0,29282.0,2440.17,0,0.0
+June      2024,P2M,Delhi,Healthcare,46,45,1,97.83,28664.0,636.98,0,0.0
+June      2024,Recharge,Uttar Pradesh,Grocery,25,25,0,100.0,28351.0,1134.04,0,0.0
+June      2024,Bill Payment,Rajasthan,Other,30,30,0,100.0,28217.0,940.57,0,0.0
+June      2024,P2P,Tamil Nadu,Healthcare,57,55,2,96.49,28124.0,511.35,0,0.0
+June      2024,P2P,Tamil Nadu,Transport,80,76,4,95.0,27857.0,366.54,0,0.0
+June      2024,P2P,Karnataka,Entertainment,70,68,2,97.14,27595.0,405.81,0,0.0
+June      2024,Recharge,Delhi,Shopping,6,6,0,100.0,27538.0,4589.67,0,0.0
+June      2024,P2P,Rajasthan,Entertainment,69,65,4,94.2,27098.0,416.89,0,0.0
+June      2024,P2P,Uttar Pradesh,Healthcare,50,46,4,92.0,26912.0,585.04,0,0.0
+June      2024,P2P,Gujarat,Entertainment,58,55,3,94.83,26786.0,487.02,0,0.0
+June      2024,Bill Payment,Tamil Nadu,Food,48,44,4,91.67,26018.0,591.32,0,0.0
+June      2024,P2M,Uttar Pradesh,Entertainment,63,61,2,96.83,25926.0,425.02,0,0.0
+June      2024,Bill Payment,Gujarat,Education,5,5,0,100.0,25245.0,5049.0,0,0.0
+June      2024,Recharge,Karnataka,Utilities,9,8,1,88.89,25177.0,3147.13,0,0.0
+June      2024,P2M,Andhra Pradesh,Healthcare,40,38,2,95.0,25172.0,662.42,0,0.0
+June      2024,Bill Payment,West Bengal,Education,5,4,1,80.0,25099.0,6274.75,0,0.0
+June      2024,P2P,Delhi,Transport,79,74,5,93.67,24885.0,336.28,0,0.0
+June      2024,Recharge,Karnataka,Grocery,23,22,1,95.65,24713.0,1123.32,0,0.0
+June      2024,P2M,Andhra Pradesh,Entertainment,53,50,3,94.34,24399.0,487.98,0,0.0
+June      2024,P2P,Gujarat,Transport,68,67,1,98.53,23958.0,357.58,1,1.47
+June      2024,P2M,Maharashtra,Transport,75,72,3,96.0,23553.0,327.13,0,0.0
+June      2024,P2M,Karnataka,Entertainment,61,56,5,91.8,23474.0,419.18,0,0.0
+June      2024,P2P,West Bengal,Entertainment,57,55,2,96.49,23120.0,420.36,0,0.0
+June      2024,Bill Payment,Delhi,Food,41,38,3,92.68,22577.0,594.13,0,0.0
+June      2024,P2M,West Bengal,Healthcare,29,28,1,96.55,22573.0,806.18,0,0.0
+June      2024,P2P,Telangana,Healthcare,48,45,3,93.75,21950.0,487.78,0,0.0
+June      2024,Bill Payment,Uttar Pradesh,Other,28,27,1,96.43,21919.0,811.81,0,0.0
+June      2024,P2M,Delhi,Transport,58,53,5,91.38,21730.0,410.0,1,1.72
+June      2024,Bill Payment,Telangana,Other,34,33,1,97.06,21720.0,658.18,0,0.0
+June      2024,Recharge,Tamil Nadu,Grocery,20,19,1,95.0,21719.0,1143.11,0,0.0
+June      2024,P2P,Maharashtra,Transport,104,101,3,97.12,21696.0,214.81,0,0.0
+June      2024,Recharge,Delhi,Grocery,20,20,0,100.0,21658.0,1082.9,0,0.0
+June      2024,P2M,Tamil Nadu,Entertainment,57,54,3,94.74,21650.0,400.93,0,0.0
+June      2024,P2P,Andhra Pradesh,Healthcare,42,42,0,100.0,21359.0,508.55,0,0.0
+June      2024,P2P,Andhra Pradesh,Entertainment,57,53,4,92.98,21198.0,399.96,0,0.0
+June      2024,P2M,Karnataka,Healthcare,48,45,3,93.75,21122.0,469.38,0,0.0
+June      2024,Bill Payment,West Bengal,Other,26,26,0,100.0,20703.0,796.27,1,3.85
+June      2024,Bill Payment,West Bengal,Food,40,38,2,95.0,20554.0,540.89,0,0.0
+June      2024,Bill Payment,Karnataka,Food,47,45,2,95.74,20444.0,454.31,0,0.0
+June      2024,P2P,Telangana,Entertainment,64,62,2,96.88,20420.0,329.35,0,0.0
+June      2024,P2M,Delhi,Entertainment,54,52,2,96.3,20364.0,391.62,0,0.0
+June      2024,P2P,Uttar Pradesh,Transport,78,76,2,97.44,20079.0,264.2,0,0.0
+June      2024,Recharge,Karnataka,Education,3,3,0,100.0,19987.0,6662.33,0,0.0
+June      2024,Recharge,Gujarat,Fuel,9,9,0,100.0,19702.0,2189.11,0,0.0
+June      2024,Bill Payment,Gujarat,Other,25,23,2,92.0,19671.0,855.26,0,0.0
+June      2024,Recharge,Maharashtra,Fuel,17,15,2,88.24,19613.0,1307.53,0,0.0
+June      2024,Bill Payment,Andhra Pradesh,Other,28,27,1,96.43,19116.0,708.0,0,0.0
+June      2024,Bill Payment,Delhi,Other,29,26,3,89.66,19105.0,734.81,0,0.0
+June      2024,Recharge,Tamil Nadu,Fuel,14,12,2,85.71,18956.0,1579.67,1,7.14
+June      2024,P2P,Gujarat,Healthcare,34,31,3,91.18,18844.0,607.87,0,0.0
+June      2024,Recharge,Andhra Pradesh,Fuel,12,11,1,91.67,18826.0,1711.45,0,0.0
+June      2024,P2M,Karnataka,Transport,65,60,5,92.31,18710.0,311.83,0,0.0
+June      2024,Bill Payment,Rajasthan,Fuel,26,23,3,88.46,18581.0,807.87,0,0.0
+June      2024,P2P,Andhra Pradesh,Transport,59,53,6,89.83,18412.0,347.4,0,0.0
+June      2024,Recharge,Uttar Pradesh,Education,4,4,0,100.0,18348.0,4587.0,0,0.0
+June      2024,Recharge,West Bengal,Fuel,9,9,0,100.0,18344.0,2038.22,0,0.0
+June      2024,Recharge,Rajasthan,Fuel,9,9,0,100.0,18134.0,2014.89,0,0.0
+June      2024,P2M,Telangana,Healthcare,37,35,2,94.59,18112.0,517.49,0,0.0
+June      2024,Recharge,Tamil Nadu,Shopping,9,9,0,100.0,17935.0,1992.78,0,0.0
+June      2024,P2M,Gujarat,Entertainment,48,43,5,89.58,17898.0,416.23,0,0.0
+June      2024,P2M,Uttar Pradesh,Transport,69,65,4,94.2,17823.0,274.2,0,0.0
+June      2024,Bill Payment,Uttar Pradesh,Entertainment,37,34,3,91.89,17800.0,523.53,0,0.0
+June      2024,Bill Payment,Rajasthan,Food,35,32,3,91.43,17788.0,555.88,0,0.0
+June      2024,P2P,West Bengal,Transport,74,71,3,95.95,17748.0,249.97,0,0.0
+June      2024,P2M,Rajasthan,Entertainment,35,33,2,94.29,17721.0,537.0,0,0.0
+June      2024,Bill Payment,Gujarat,Food,38,38,0,100.0,17517.0,460.97,0,0.0
+June      2024,Bill Payment,Telangana,Food,34,32,2,94.12,17497.0,546.78,0,0.0
+June      2024,Recharge,Rajasthan,Utilities,6,6,0,100.0,17490.0,2915.0,0,0.0
+June      2024,Recharge,Karnataka,Fuel,10,10,0,100.0,17435.0,1743.5,0,0.0
+June      2024,Recharge,Rajasthan,Grocery,17,17,0,100.0,17223.0,1013.12,0,0.0
+June      2024,Recharge,Andhra Pradesh,Utilities,8,6,2,75.0,17108.0,2851.33,0,0.0
+June      2024,Recharge,Uttar Pradesh,Shopping,14,13,1,92.86,16895.0,1299.62,0,0.0
+June      2024,P2M,Gujarat,Transport,41,38,3,92.68,16780.0,441.58,0,0.0
+June      2024,P2M,Telangana,Transport,47,45,2,95.74,16396.0,364.36,0,0.0
+June      2024,P2P,Telangana,Transport,60,55,5,91.67,16374.0,297.71,0,0.0
+June      2024,P2P,Rajasthan,Healthcare,37,36,1,97.3,16188.0,449.67,0,0.0
+June      2024,Bill Payment,Maharashtra,Entertainment,35,35,0,100.0,15798.0,451.37,0,0.0
+June      2024,P2P,West Bengal,Healthcare,33,31,2,93.94,15598.0,503.16,0,0.0
+June      2024,Bill Payment,Andhra Pradesh,Food,40,38,2,95.0,15278.0,402.05,0,0.0
+June      2024,P2P,Rajasthan,Transport,49,46,3,93.88,15214.0,330.74,0,0.0
+June      2024,Recharge,Maharashtra,Food,26,26,0,100.0,14898.0,573.0,0,0.0
+June      2024,P2M,Telangana,Entertainment,41,35,6,85.37,14860.0,424.57,0,0.0
+June      2024,Bill Payment,Uttar Pradesh,Healthcare,22,22,0,100.0,14602.0,663.73,0,0.0
+June      2024,P2M,Rajasthan,Transport,55,52,3,94.55,14432.0,277.54,0,0.0
+June      2024,Recharge,Andhra Pradesh,Grocery,17,17,0,100.0,14386.0,846.24,0,0.0
+June      2024,P2M,West Bengal,Transport,42,40,2,95.24,14192.0,354.8,0,0.0
+June      2024,Recharge,West Bengal,Education,5,5,0,100.0,13848.0,2769.6,0,0.0
+June      2024,Recharge,Andhra Pradesh,Shopping,6,5,1,83.33,13750.0,2750.0,1,16.67
+June      2024,P2M,Tamil Nadu,Transport,44,41,3,93.18,13171.0,321.24,0,0.0
+June      2024,P2M,Gujarat,Healthcare,32,27,5,84.38,13052.0,483.41,0,0.0
+June      2024,Bill Payment,Telangana,Education,7,7,0,100.0,12995.0,1856.43,0,0.0
+June      2024,Recharge,Karnataka,Other,16,15,1,93.75,12599.0,839.93,0,0.0
+June      2024,Recharge,Telangana,Grocery,15,14,1,93.33,12586.0,899.0,0,0.0
+June      2024,Bill Payment,Maharashtra,Education,4,4,0,100.0,12316.0,3079.0,0,0.0
+June      2024,Recharge,Tamil Nadu,Utilities,8,7,1,87.5,12151.0,1735.86,0,0.0
+June      2024,P2M,Andhra Pradesh,Transport,42,40,2,95.24,12097.0,302.43,0,0.0
+June      2024,Recharge,Gujarat,Shopping,9,9,0,100.0,12062.0,1340.22,0,0.0
+June      2024,Recharge,Maharashtra,Other,15,14,1,93.33,11621.0,830.07,0,0.0
+June      2024,Bill Payment,Karnataka,Healthcare,21,21,0,100.0,11461.0,545.76,0,0.0
+June      2024,Bill Payment,Delhi,Entertainment,28,28,0,100.0,11299.0,403.54,0,0.0
+June      2024,Bill Payment,Andhra Pradesh,Healthcare,16,15,1,93.75,11269.0,751.27,0,0.0
+June      2024,Recharge,Andhra Pradesh,Education,3,3,0,100.0,11120.0,3706.67,0,0.0
+June      2024,P2M,West Bengal,Entertainment,30,30,0,100.0,10707.0,356.9,0,0.0
+June      2024,Recharge,Gujarat,Utilities,6,5,1,83.33,10465.0,2093.0,0,0.0
+June      2024,Recharge,Tamil Nadu,Education,2,2,0,100.0,10265.0,5132.5,0,0.0
+June      2024,Recharge,Uttar Pradesh,Other,11,11,0,100.0,10125.0,920.45,0,0.0
+June      2024,Bill Payment,West Bengal,Entertainment,19,19,0,100.0,10076.0,530.32,0,0.0
+June      2024,Bill Payment,Tamil Nadu,Entertainment,25,23,2,92.0,9881.0,429.61,0,0.0
+June      2024,Recharge,Uttar Pradesh,Fuel,7,7,0,100.0,9857.0,1408.14,0,0.0
+June      2024,Recharge,Delhi,Food,16,16,0,100.0,9834.0,614.63,0,0.0
+June      2024,Bill Payment,Karnataka,Entertainment,27,26,1,96.3,9688.0,372.62,0,0.0
+June      2024,Bill Payment,Maharashtra,Healthcare,21,21,0,100.0,9530.0,453.81,0,0.0
+June      2024,Recharge,Rajasthan,Education,3,2,1,66.67,8826.0,4413.0,0,0.0
+June      2024,Bill Payment,Gujarat,Entertainment,20,20,0,100.0,8690.0,434.5,0,0.0
+June      2024,Recharge,Uttar Pradesh,Food,18,15,3,83.33,8584.0,572.27,0,0.0
+June      2024,Recharge,Telangana,Utilities,3,3,0,100.0,8498.0,2832.67,0,0.0
+June      2024,Recharge,Telangana,Fuel,7,7,0,100.0,8212.0,1173.14,0,0.0
+June      2024,Bill Payment,Delhi,Transport,25,25,0,100.0,8167.0,326.68,0,0.0
+June      2024,Bill Payment,Maharashtra,Transport,33,32,1,96.97,8150.0,254.69,0,0.0
+June      2024,Recharge,Tamil Nadu,Other,11,9,2,81.82,8054.0,894.89,0,0.0
+June      2024,Bill Payment,West Bengal,Healthcare,14,13,1,92.86,7978.0,613.69,0,0.0
+June      2024,Recharge,Karnataka,Food,16,16,0,100.0,7967.0,497.94,0,0.0
+June      2024,Bill Payment,Uttar Pradesh,Transport,28,26,2,92.86,7880.0,303.08,0,0.0
+June      2024,Bill Payment,Andhra Pradesh,Transport,26,25,1,96.15,7824.0,312.96,0,0.0
+June      2024,Bill Payment,Andhra Pradesh,Entertainment,20,19,1,95.0,7798.0,410.42,0,0.0
+June      2024,Recharge,Uttar Pradesh,Entertainment,13,13,0,100.0,7791.0,599.31,0,0.0
+June      2024,Recharge,Andhra Pradesh,Other,9,9,0,100.0,7722.0,858.0,0,0.0
+June      2024,Recharge,West Bengal,Utilities,6,5,1,83.33,7697.0,1539.4,0,0.0
+June      2024,Bill Payment,Gujarat,Healthcare,17,16,1,94.12,7436.0,464.75,0,0.0
+June      2024,Bill Payment,Tamil Nadu,Healthcare,17,16,1,94.12,7360.0,460.0,0,0.0
+June      2024,Recharge,Delhi,Education,2,2,0,100.0,7274.0,3637.0,0,0.0
+June      2024,Recharge,Rajasthan,Shopping,6,6,0,100.0,7227.0,1204.5,0,0.0
+June      2024,Recharge,Karnataka,Entertainment,10,9,1,90.0,7187.0,798.56,0,0.0
+June      2024,Recharge,Delhi,Healthcare,7,7,0,100.0,7093.0,1013.29,0,0.0
+June      2024,Bill Payment,Telangana,Entertainment,20,20,0,100.0,6960.0,348.0,0,0.0
+June      2024,Recharge,Delhi,Other,11,11,0,100.0,6946.0,631.45,0,0.0
+June      2024,Recharge,Delhi,Fuel,10,8,2,80.0,6822.0,852.75,0,0.0
+June      2024,Bill Payment,Telangana,Transport,21,20,1,95.24,6794.0,339.7,0,0.0
+June      2024,Recharge,Rajasthan,Other,9,8,1,88.89,6699.0,837.38,0,0.0
+June      2024,Recharge,Gujarat,Food,13,12,1,92.31,6505.0,542.08,0,0.0
+June      2024,Bill Payment,Karnataka,Transport,25,23,2,92.0,6368.0,276.87,0,0.0
+June      2024,Bill Payment,Tamil Nadu,Transport,25,24,1,96.0,6289.0,262.04,0,0.0
+June      2024,Recharge,Andhra Pradesh,Entertainment,9,9,0,100.0,5836.0,648.44,0,0.0
+June      2024,Recharge,Gujarat,Other,11,11,0,100.0,5803.0,527.55,0,0.0
+June      2024,Recharge,Andhra Pradesh,Food,14,12,2,85.71,5667.0,472.25,0,0.0
+June      2024,Bill Payment,Delhi,Healthcare,11,11,0,100.0,5420.0,492.73,0,0.0
+June      2024,Bill Payment,Rajasthan,Transport,22,22,0,100.0,5304.0,241.09,0,0.0
+June      2024,Recharge,Telangana,Healthcare,8,8,0,100.0,5298.0,662.25,1,12.5
+June      2024,Recharge,Telangana,Food,10,10,0,100.0,5161.0,516.1,0,0.0
+June      2024,Recharge,West Bengal,Other,8,7,1,87.5,4888.0,698.29,0,0.0
+June      2024,Recharge,Maharashtra,Entertainment,12,11,1,91.67,4796.0,436.0,0,0.0
+June      2024,Bill Payment,Telangana,Healthcare,11,11,0,100.0,4617.0,419.73,0,0.0
+June      2024,Bill Payment,Gujarat,Transport,18,18,0,100.0,4613.0,256.28,0,0.0
+June      2024,Bill Payment,Rajasthan,Healthcare,9,9,0,100.0,4566.0,507.33,0,0.0
+June      2024,Recharge,Delhi,Entertainment,9,8,1,88.89,4536.0,567.0,1,11.11
+June      2024,Recharge,Gujarat,Entertainment,8,8,0,100.0,4386.0,548.25,0,0.0
+June      2024,Bill Payment,Rajasthan,Entertainment,18,16,2,88.89,4238.0,264.88,0,0.0
+June      2024,Recharge,Tamil Nadu,Food,12,11,1,91.67,4058.0,368.91,0,0.0
+June      2024,Recharge,Telangana,Entertainment,10,7,3,70.0,4013.0,573.29,0,0.0
+June      2024,Recharge,Uttar Pradesh,Healthcare,6,6,0,100.0,3992.0,665.33,0,0.0
+June      2024,Recharge,Maharashtra,Healthcare,7,7,0,100.0,3832.0,547.43,0,0.0
+June      2024,Recharge,Tamil Nadu,Entertainment,9,9,0,100.0,3774.0,419.33,0,0.0
+June      2024,Recharge,Rajasthan,Food,15,12,3,80.0,3688.0,307.33,0,0.0
+June      2024,Recharge,Karnataka,Healthcare,5,5,0,100.0,3671.0,734.2,0,0.0
+June      2024,Recharge,Tamil Nadu,Transport,10,10,0,100.0,3623.0,362.3,0,0.0
+June      2024,Bill Payment,West Bengal,Transport,15,15,0,100.0,3521.0,234.73,0,0.0
+June      2024,Recharge,West Bengal,Food,11,10,1,90.91,3501.0,350.1,0,0.0
+June      2024,Recharge,Telangana,Other,6,6,0,100.0,3472.0,578.67,0,0.0
+June      2024,Recharge,Andhra Pradesh,Transport,8,7,1,87.5,3395.0,485.0,0,0.0
+June      2024,Recharge,Delhi,Transport,13,13,0,100.0,2895.0,222.69,0,0.0
+June      2024,Recharge,Maharashtra,Education,2,2,0,100.0,2867.0,1433.5,0,0.0
+June      2024,Recharge,Rajasthan,Entertainment,8,8,0,100.0,2748.0,343.5,0,0.0
+June      2024,Recharge,Gujarat,Healthcare,6,6,0,100.0,2422.0,403.67,0,0.0
+June      2024,Recharge,Rajasthan,Healthcare,4,4,0,100.0,2249.0,562.25,0,0.0
+June      2024,Recharge,Maharashtra,Transport,7,7,0,100.0,2180.0,311.43,0,0.0
+June      2024,Recharge,West Bengal,Entertainment,8,8,0,100.0,2167.0,270.88,0,0.0
+June      2024,Recharge,Uttar Pradesh,Transport,10,10,0,100.0,1913.0,191.3,0,0.0
+June      2024,Recharge,West Bengal,Transport,6,6,0,100.0,1663.0,277.17,0,0.0
+June      2024,Recharge,Tamil Nadu,Healthcare,5,4,1,80.0,1572.0,393.0,0,0.0
+June      2024,Recharge,West Bengal,Healthcare,5,4,1,80.0,1475.0,368.75,0,0.0
+June      2024,Recharge,Karnataka,Transport,7,7,0,100.0,1320.0,188.57,0,0.0
+June      2024,Recharge,Andhra Pradesh,Healthcare,3,3,0,100.0,818.0,272.67,0,0.0
+June      2024,Recharge,Telangana,Transport,4,3,1,75.0,813.0,271.0,0,0.0
+June      2024,Recharge,Telangana,Education,1,1,0,100.0,797.0,797.0,0,0.0
+June      2024,Recharge,Gujarat,Transport,4,4,0,100.0,699.0,174.75,0,0.0
+June      2024,Recharge,Rajasthan,Transport,3,3,0,100.0,380.0,126.67,0,0.0

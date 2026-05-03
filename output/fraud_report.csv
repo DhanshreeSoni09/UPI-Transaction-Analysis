@@ -1,0 +1,3199 @@
+sender_state,transaction_type,merchant_category,sender_bank,total_transactions,fraud_count,fraud_rate_pct,fraud_amount_inr,risk_level
+Rajasthan,Bill Payment,Education,Kotak,9,2,22.22,4461.0,HIGH RISK
+Rajasthan,Recharge,Entertainment,IndusInd,8,1,12.5,93.0,HIGH RISK
+Gujarat,Recharge,Transport,ICICI,9,1,11.11,376.0,HIGH RISK
+Telangana,Bill Payment,Education,ICICI,10,1,10.0,8105.0,HIGH RISK
+Delhi,Recharge,Transport,IndusInd,10,1,10.0,251.0,HIGH RISK
+Rajasthan,Recharge,Shopping,ICICI,10,1,10.0,5072.0,HIGH RISK
+Karnataka,Recharge,Entertainment,ICICI,10,1,10.0,156.0,HIGH RISK
+Andhra Pradesh,Recharge,Entertainment,IndusInd,11,1,9.09,133.0,HIGH RISK
+Rajasthan,Recharge,Healthcare,SBI,12,1,8.33,754.0,HIGH RISK
+Telangana,Recharge,Healthcare,SBI,12,1,8.33,257.0,HIGH RISK
+Delhi,Bill Payment,Healthcare,Kotak,13,1,7.69,222.0,MEDIUM RISK
+Tamil Nadu,Recharge,Other,IndusInd,14,1,7.14,986.0,MEDIUM RISK
+Tamil Nadu,Bill Payment,Healthcare,ICICI,29,2,6.9,1774.0,MEDIUM RISK
+Karnataka,Recharge,Shopping,Kotak,15,1,6.67,1058.0,MEDIUM RISK
+Karnataka,Recharge,Healthcare,SBI,17,1,5.88,361.0,MEDIUM RISK
+Maharashtra,Recharge,Education,SBI,17,1,5.88,4410.0,MEDIUM RISK
+Uttar Pradesh,Recharge,Food,IndusInd,17,1,5.88,100.0,MEDIUM RISK
+Tamil Nadu,Bill Payment,Healthcare,Kotak,18,1,5.56,480.0,MEDIUM RISK
+Maharashtra,Recharge,Healthcare,ICICI,18,1,5.56,96.0,MEDIUM RISK
+Delhi,Recharge,Entertainment,HDFC,20,1,5.0,365.0,MEDIUM RISK
+Karnataka,Recharge,Shopping,Axis,21,1,4.76,188.0,LOW RISK
+Maharashtra,Recharge,Other,IndusInd,22,1,4.55,619.0,LOW RISK
+Maharashtra,Bill Payment,Education,ICICI,22,1,4.55,5312.0,LOW RISK
+Uttar Pradesh,Recharge,Grocery,Kotak,22,1,4.55,268.0,LOW RISK
+Andhra Pradesh,Recharge,Shopping,SBI,23,1,4.35,1525.0,LOW RISK
+Gujarat,Bill Payment,Entertainment,ICICI,24,1,4.17,244.0,LOW RISK
+Rajasthan,Recharge,Food,HDFC,24,1,4.17,28.0,LOW RISK
+Maharashtra,Recharge,Transport,HDFC,24,1,4.17,859.0,LOW RISK
+Andhra Pradesh,P2M,Education,Yes Bank,25,1,4.0,8252.0,LOW RISK
+Rajasthan,P2M,Other,PNB,56,2,3.57,1523.0,LOW RISK
+Karnataka,Recharge,Utilities,HDFC,28,1,3.57,3632.0,LOW RISK
+Telangana,Bill Payment,Shopping,Kotak,28,1,3.57,854.0,LOW RISK
+Andhra Pradesh,Bill Payment,Transport,Yes Bank,29,1,3.45,190.0,LOW RISK
+Delhi,P2M,Education,Axis,29,1,3.45,14656.0,LOW RISK
+Tamil Nadu,Recharge,Fuel,SBI,29,1,3.45,1267.0,LOW RISK
+Gujarat,Bill Payment,Shopping,IndusInd,30,1,3.33,4188.0,LOW RISK
+Gujarat,Bill Payment,Transport,HDFC,31,1,3.23,416.0,LOW RISK
+Andhra Pradesh,Bill Payment,Utilities,ICICI,31,1,3.23,9879.0,LOW RISK
+Gujarat,P2P,Education,ICICI,32,1,3.13,4505.0,LOW RISK
+Gujarat,Bill Payment,Shopping,PNB,32,1,3.13,802.0,LOW RISK
+Rajasthan,Bill Payment,Other,HDFC,32,1,3.13,2057.0,LOW RISK
+West Bengal,Recharge,Shopping,SBI,33,1,3.03,268.0,LOW RISK
+Tamil Nadu,Bill Payment,Fuel,Kotak,33,1,3.03,1340.0,LOW RISK
+Rajasthan,P2M,Transport,IndusInd,66,2,3.03,412.0,LOW RISK
+Maharashtra,Recharge,Fuel,ICICI,33,1,3.03,438.0,LOW RISK
+West Bengal,Recharge,Grocery,Axis,33,1,3.03,727.0,LOW RISK
+Delhi,Bill Payment,Fuel,Kotak,33,1,3.03,2690.0,LOW RISK
+Gujarat,P2P,Transport,Axis,67,2,2.99,1174.0,LOW RISK
+Maharashtra,Recharge,Shopping,HDFC,34,1,2.94,4958.0,LOW RISK
+Rajasthan,Bill Payment,Food,Axis,34,1,2.94,572.0,LOW RISK
+Maharashtra,Bill Payment,Entertainment,Yes Bank,35,1,2.86,191.0,LOW RISK
+Telangana,Bill Payment,Entertainment,Yes Bank,37,1,2.7,533.0,LOW RISK
+Uttar Pradesh,Bill Payment,Transport,Axis,38,1,2.63,150.0,LOW RISK
+West Bengal,P2M,Entertainment,PNB,38,1,2.63,631.0,LOW RISK
+Gujarat,P2M,Education,SBI,39,1,2.56,5478.0,LOW RISK
+Delhi,Bill Payment,Fuel,Axis,40,1,2.5,682.0,LOW RISK
+Tamil Nadu,P2M,Healthcare,Kotak,40,1,2.5,195.0,LOW RISK
+Telangana,Bill Payment,Transport,HDFC,40,1,2.5,59.0,LOW RISK
+Andhra Pradesh,Recharge,Grocery,HDFC,41,1,2.44,178.0,LOW RISK
+Andhra Pradesh,Bill Payment,Shopping,HDFC,41,1,2.44,654.0,LOW RISK
+Uttar Pradesh,P2M,Education,PNB,41,1,2.44,17718.0,LOW RISK
+Andhra Pradesh,Bill Payment,Entertainment,ICICI,41,1,2.44,204.0,LOW RISK
+Delhi,P2P,Healthcare,Kotak,42,1,2.38,215.0,LOW RISK
+Uttar Pradesh,Bill Payment,Fuel,PNB,42,1,2.38,1051.0,LOW RISK
+Maharashtra,P2P,Education,Kotak,43,1,2.33,1194.0,LOW RISK
+Telangana,P2M,Entertainment,Kotak,44,1,2.27,1050.0,LOW RISK
+Tamil Nadu,Bill Payment,Fuel,PNB,45,1,2.22,3416.0,LOW RISK
+Maharashtra,Bill Payment,Utilities,PNB,45,1,2.22,2986.0,LOW RISK
+West Bengal,Bill Payment,Grocery,Axis,45,1,2.22,1402.0,LOW RISK
+Andhra Pradesh,P2M,Utilities,Kotak,46,1,2.17,7833.0,LOW RISK
+Karnataka,Bill Payment,Shopping,Kotak,46,1,2.17,1356.0,LOW RISK
+Karnataka,P2P,Utilities,Yes Bank,92,2,2.17,1497.0,LOW RISK
+Gujarat,P2P,Utilities,Axis,92,2,2.17,980.0,LOW RISK
+Maharashtra,Bill Payment,Utilities,Axis,46,1,2.17,204.0,LOW RISK
+Gujarat,Bill Payment,Utilities,HDFC,47,1,2.13,216.0,LOW RISK
+Karnataka,P2P,Education,Axis,47,1,2.13,2756.0,LOW RISK
+Uttar Pradesh,Bill Payment,Other,IndusInd,48,1,2.08,193.0,LOW RISK
+Telangana,Bill Payment,Other,ICICI,48,1,2.08,1767.0,LOW RISK
+Karnataka,Recharge,Grocery,HDFC,48,1,2.08,526.0,LOW RISK
+Uttar Pradesh,P2P,Education,Axis,48,1,2.08,6799.0,LOW RISK
+Uttar Pradesh,P2M,Healthcare,Axis,49,1,2.04,165.0,LOW RISK
+Tamil Nadu,P2P,Fuel,PNB,99,2,2.02,4867.0,LOW RISK
+Gujarat,P2M,Transport,Yes Bank,50,1,2.0,199.0,LOW RISK
+Telangana,P2P,Other,Axis,102,2,1.96,509.0,LOW RISK
+Tamil Nadu,Bill Payment,Shopping,IndusInd,51,1,1.96,1436.0,LOW RISK
+West Bengal,Bill Payment,Grocery,IndusInd,51,1,1.96,2976.0,LOW RISK
+Karnataka,Bill Payment,Grocery,Kotak,51,1,1.96,327.0,LOW RISK
+Andhra Pradesh,P2M,Fuel,Axis,52,1,1.92,3857.0,LOW RISK
+Karnataka,Bill Payment,Grocery,PNB,105,2,1.9,4151.0,LOW RISK
+Andhra Pradesh,P2M,Transport,PNB,53,1,1.89,323.0,LOW RISK
+Gujarat,Bill Payment,Food,PNB,53,1,1.89,405.0,LOW RISK
+Telangana,Bill Payment,Other,HDFC,54,1,1.85,446.0,LOW RISK
+Karnataka,P2M,Transport,Kotak,54,1,1.85,70.0,LOW RISK
+Uttar Pradesh,P2P,Transport,Axis,108,2,1.85,639.0,LOW RISK
+Delhi,P2M,Healthcare,PNB,55,1,1.82,143.0,LOW RISK
+Gujarat,Bill Payment,Food,ICICI,55,1,1.82,232.0,LOW RISK
+Tamil Nadu,P2M,Shopping,PNB,111,2,1.8,5369.0,LOW RISK
+Rajasthan,P2P,Shopping,PNB,112,2,1.79,12776.0,LOW RISK
+West Bengal,P2M,Food,IndusInd,113,2,1.77,971.0,LOW RISK
+West Bengal,Bill Payment,Food,Yes Bank,57,1,1.75,1665.0,LOW RISK
+Delhi,P2P,Entertainment,ICICI,115,2,1.74,770.0,LOW RISK
+Uttar Pradesh,Bill Payment,Healthcare,SBI,58,1,1.72,1086.0,LOW RISK
+Rajasthan,P2M,Shopping,HDFC,117,2,1.71,8955.0,LOW RISK
+Telangana,P2M,Transport,Yes Bank,59,1,1.69,486.0,LOW RISK
+Karnataka,Bill Payment,Other,IndusInd,59,1,1.69,1275.0,LOW RISK
+West Bengal,P2P,Education,SBI,60,1,1.67,11427.0,LOW RISK
+Gujarat,P2P,Entertainment,Kotak,60,1,1.67,224.0,LOW RISK
+Maharashtra,Bill Payment,Other,ICICI,61,1,1.64,275.0,LOW RISK
+Maharashtra,Bill Payment,Shopping,PNB,62,1,1.61,1714.0,LOW RISK
+Telangana,P2M,Transport,IndusInd,63,1,1.59,348.0,LOW RISK
+Maharashtra,Bill Payment,Utilities,IndusInd,63,1,1.59,173.0,LOW RISK
+Uttar Pradesh,P2M,Entertainment,Kotak,63,1,1.59,255.0,LOW RISK
+Gujarat,P2M,Shopping,HDFC,127,2,1.57,3067.0,LOW RISK
+Rajasthan,Bill Payment,Grocery,PNB,64,1,1.56,1443.0,LOW RISK
+Uttar Pradesh,Bill Payment,Food,Axis,65,1,1.54,521.0,LOW RISK
+Maharashtra,P2P,Education,IndusInd,65,1,1.54,5470.0,LOW RISK
+Uttar Pradesh,Bill Payment,Food,PNB,65,1,1.54,922.0,LOW RISK
+Karnataka,P2P,Healthcare,Yes Bank,65,1,1.54,429.0,LOW RISK
+Karnataka,Bill Payment,Other,HDFC,66,1,1.52,405.0,LOW RISK
+Andhra Pradesh,P2M,Fuel,IndusInd,66,1,1.52,1392.0,LOW RISK
+Rajasthan,P2M,Utilities,Axis,66,1,1.52,1941.0,LOW RISK
+West Bengal,P2P,Grocery,IndusInd,201,3,1.49,9065.0,LOW RISK
+West Bengal,P2M,Grocery,PNB,134,2,1.49,2378.0,LOW RISK
+Tamil Nadu,P2M,Utilities,Axis,67,1,1.49,1487.0,LOW RISK
+Uttar Pradesh,P2P,Healthcare,PNB,68,1,1.47,370.0,LOW RISK
+Karnataka,P2P,Other,Yes Bank,137,2,1.46,1325.0,LOW RISK
+Rajasthan,P2P,Fuel,Yes Bank,69,1,1.45,343.0,LOW RISK
+Delhi,Bill Payment,Food,ICICI,70,1,1.43,760.0,LOW RISK
+Delhi,P2M,Healthcare,HDFC,70,1,1.43,904.0,LOW RISK
+Maharashtra,P2P,Entertainment,PNB,140,2,1.43,1024.0,LOW RISK
+Telangana,P2M,Other,Axis,71,1,1.41,334.0,LOW RISK
+Delhi,P2P,Entertainment,HDFC,142,2,1.41,1554.0,LOW RISK
+Andhra Pradesh,P2P,Other,Kotak,72,1,1.39,609.0,LOW RISK
+West Bengal,P2P,Transport,IndusInd,72,1,1.39,257.0,LOW RISK
+Karnataka,Bill Payment,Shopping,ICICI,72,1,1.39,726.0,LOW RISK
+Maharashtra,P2M,Grocery,Kotak,218,3,1.38,5563.0,LOW RISK
+Delhi,P2M,Utilities,IndusInd,73,1,1.37,3886.0,LOW RISK
+Uttar Pradesh,Recharge,Grocery,SBI,73,1,1.37,662.0,LOW RISK
+Andhra Pradesh,P2P,Transport,Yes Bank,73,1,1.37,112.0,LOW RISK
+Rajasthan,P2P,Transport,Yes Bank,74,1,1.35,159.0,LOW RISK
+Karnataka,Bill Payment,Entertainment,SBI,74,1,1.35,225.0,LOW RISK
+Andhra Pradesh,P2M,Fuel,ICICI,74,1,1.35,291.0,LOW RISK
+Maharashtra,P2P,Healthcare,Yes Bank,75,1,1.33,402.0,LOW RISK
+Telangana,P2P,Other,Kotak,75,1,1.33,445.0,LOW RISK
+Telangana,P2M,Other,ICICI,76,1,1.32,1491.0,LOW RISK
+Tamil Nadu,P2M,Transport,Yes Bank,76,1,1.32,79.0,LOW RISK
+Uttar Pradesh,Bill Payment,Grocery,Kotak,76,1,1.32,130.0,LOW RISK
+Karnataka,P2P,Fuel,IndusInd,154,2,1.3,1519.0,LOW RISK
+West Bengal,P2M,Other,PNB,78,1,1.28,452.0,LOW RISK
+Andhra Pradesh,Bill Payment,Shopping,SBI,79,1,1.27,909.0,LOW RISK
+Rajasthan,P2P,Utilities,IndusInd,80,1,1.25,1662.0,LOW RISK
+Karnataka,Bill Payment,Grocery,IndusInd,81,1,1.23,749.0,LOW RISK
+Gujarat,P2P,Fuel,Axis,81,1,1.23,457.0,LOW RISK
+Uttar Pradesh,Bill Payment,Grocery,Axis,81,1,1.23,2546.0,LOW RISK
+Rajasthan,P2M,Food,HDFC,163,2,1.23,645.0,LOW RISK
+Andhra Pradesh,P2M,Food,Kotak,81,1,1.23,441.0,LOW RISK
+Rajasthan,Bill Payment,Other,SBI,83,1,1.2,786.0,LOW RISK
+Tamil Nadu,P2M,Education,SBI,84,1,1.19,14213.0,LOW RISK
+Gujarat,P2P,Other,IndusInd,84,1,1.19,406.0,LOW RISK
+Gujarat,P2M,Shopping,PNB,84,1,1.19,854.0,LOW RISK
+Rajasthan,P2M,Shopping,PNB,85,1,1.18,3124.0,LOW RISK
+West Bengal,P2P,Entertainment,ICICI,85,1,1.18,151.0,LOW RISK
+Uttar Pradesh,P2P,Food,ICICI,254,3,1.18,3704.0,LOW RISK
+Gujarat,P2M,Shopping,Yes Bank,85,1,1.18,1100.0,LOW RISK
+Delhi,P2M,Other,PNB,85,1,1.18,562.0,LOW RISK
+Karnataka,P2P,Transport,Kotak,86,1,1.16,62.0,LOW RISK
+Delhi,P2P,Utilities,Axis,86,1,1.16,1163.0,LOW RISK
+Delhi,P2M,Entertainment,Axis,87,1,1.15,100.0,LOW RISK
+Andhra Pradesh,P2M,Shopping,Yes Bank,88,1,1.14,7625.0,LOW RISK
+Uttar Pradesh,Bill Payment,Food,ICICI,89,1,1.12,301.0,LOW RISK
+Karnataka,P2M,Entertainment,Yes Bank,90,1,1.11,1752.0,LOW RISK
+Delhi,P2M,Shopping,Yes Bank,90,1,1.11,4973.0,LOW RISK
+Uttar Pradesh,P2M,Fuel,Kotak,90,1,1.11,1073.0,LOW RISK
+Andhra Pradesh,P2M,Fuel,HDFC,90,1,1.11,759.0,LOW RISK
+West Bengal,P2M,Shopping,ICICI,90,1,1.11,1728.0,LOW RISK
+Tamil Nadu,Bill Payment,Fuel,SBI,90,1,1.11,3773.0,LOW RISK
+Gujarat,P2P,Food,HDFC,182,2,1.1,266.0,LOW RISK
+Tamil Nadu,P2M,Utilities,ICICI,92,1,1.09,2654.0,LOW RISK
+West Bengal,P2P,Utilities,PNB,92,1,1.09,282.0,LOW RISK
+Telangana,P2P,Utilities,Axis,93,1,1.08,1851.0,LOW RISK
+Delhi,P2P,Other,Kotak,93,1,1.08,2894.0,LOW RISK
+Delhi,P2M,Transport,ICICI,93,1,1.08,86.0,LOW RISK
+Karnataka,P2M,Entertainment,PNB,93,1,1.08,228.0,LOW RISK
+West Bengal,P2P,Shopping,Kotak,94,1,1.06,8895.0,LOW RISK
+Uttar Pradesh,Bill Payment,Food,HDFC,95,1,1.05,333.0,LOW RISK
+Andhra Pradesh,P2P,Utilities,Axis,95,1,1.05,353.0,LOW RISK
+Rajasthan,P2P,Shopping,Yes Bank,95,1,1.05,890.0,LOW RISK
+Tamil Nadu,P2M,Entertainment,HDFC,95,1,1.05,621.0,LOW RISK
+Tamil Nadu,Bill Payment,Transport,SBI,95,1,1.05,62.0,LOW RISK
+Telangana,P2P,Other,IndusInd,95,1,1.05,1635.0,LOW RISK
+Andhra Pradesh,P2M,Utilities,ICICI,96,1,1.04,4875.0,LOW RISK
+Rajasthan,P2M,Utilities,HDFC,96,1,1.04,6673.0,LOW RISK
+West Bengal,Bill Payment,Other,SBI,98,1,1.02,3411.0,LOW RISK
+Delhi,P2M,Shopping,IndusInd,98,1,1.02,7402.0,LOW RISK
+Gujarat,P2P,Other,ICICI,98,1,1.02,387.0,LOW RISK
+Karnataka,P2M,Fuel,Axis,99,1,1.01,512.0,LOW RISK
+Delhi,P2M,Food,Kotak,100,1,1.0,474.0,LOW RISK
+Telangana,P2M,Fuel,ICICI,100,1,1.0,389.0,LOW RISK
+Uttar Pradesh,P2P,Entertainment,Yes Bank,100,1,1.0,158.0,LOW RISK
+Rajasthan,P2M,Shopping,IndusInd,101,1,0.99,547.0,LOW RISK
+Delhi,P2M,Shopping,Kotak,102,1,0.98,3584.0,LOW RISK
+West Bengal,P2M,Food,PNB,102,1,0.98,139.0,LOW RISK
+Tamil Nadu,P2P,Healthcare,HDFC,102,1,0.98,147.0,LOW RISK
+Maharashtra,P2P,Fuel,ICICI,204,2,0.98,9303.0,LOW RISK
+Gujarat,P2P,Utilities,ICICI,102,1,0.98,2581.0,LOW RISK
+Tamil Nadu,P2P,Fuel,IndusInd,102,1,0.98,540.0,LOW RISK
+Karnataka,P2M,Transport,ICICI,105,1,0.95,754.0,LOW RISK
+Rajasthan,P2P,Other,PNB,105,1,0.95,6908.0,LOW RISK
+Andhra Pradesh,P2M,Grocery,Kotak,105,1,0.95,257.0,LOW RISK
+Uttar Pradesh,P2P,Transport,IndusInd,105,1,0.95,100.0,LOW RISK
+Karnataka,P2M,Other,Yes Bank,105,1,0.95,1214.0,LOW RISK
+Maharashtra,P2P,Healthcare,HDFC,107,1,0.93,426.0,LOW RISK
+Delhi,P2M,Fuel,Axis,107,1,0.93,868.0,LOW RISK
+Gujarat,P2M,Food,IndusInd,108,1,0.93,2051.0,LOW RISK
+Maharashtra,P2P,Entertainment,Kotak,107,1,0.93,346.0,LOW RISK
+Uttar Pradesh,P2P,Fuel,Kotak,107,1,0.93,408.0,LOW RISK
+Delhi,P2P,Other,PNB,108,1,0.93,1223.0,LOW RISK
+Tamil Nadu,P2P,Shopping,Kotak,107,1,0.93,2282.0,LOW RISK
+Tamil Nadu,P2M,Food,Kotak,109,1,0.92,1598.0,LOW RISK
+Karnataka,P2M,Shopping,PNB,109,1,0.92,1175.0,LOW RISK
+Gujarat,P2P,Food,Kotak,109,1,0.92,162.0,LOW RISK
+Gujarat,P2M,Utilities,HDFC,110,1,0.91,12373.0,LOW RISK
+Rajasthan,P2P,Fuel,ICICI,110,1,0.91,582.0,LOW RISK
+Telangana,P2P,Entertainment,HDFC,110,1,0.91,171.0,LOW RISK
+Tamil Nadu,P2M,Other,SBI,223,2,0.9,479.0,LOW RISK
+Delhi,P2M,Transport,HDFC,111,1,0.9,59.0,LOW RISK
+West Bengal,P2P,Shopping,Axis,111,1,0.9,4181.0,LOW RISK
+West Bengal,P2P,Shopping,IndusInd,111,1,0.9,4885.0,LOW RISK
+Karnataka,P2M,Other,IndusInd,114,1,0.88,288.0,LOW RISK
+Telangana,P2P,Other,Yes Bank,114,1,0.88,987.0,LOW RISK
+Maharashtra,Bill Payment,Grocery,Axis,114,1,0.88,1857.0,LOW RISK
+Telangana,P2P,Fuel,IndusInd,114,1,0.88,5383.0,LOW RISK
+Rajasthan,P2M,Food,Yes Bank,115,1,0.87,1370.0,LOW RISK
+Tamil Nadu,P2P,Grocery,Yes Bank,232,2,0.86,1730.0,LOW RISK
+Maharashtra,P2P,Entertainment,Yes Bank,117,1,0.85,241.0,LOW RISK
+Karnataka,P2P,Shopping,Kotak,118,1,0.85,477.0,LOW RISK
+Gujarat,P2P,Utilities,HDFC,117,1,0.85,4027.0,LOW RISK
+Tamil Nadu,P2P,Entertainment,ICICI,117,1,0.85,1214.0,LOW RISK
+Delhi,P2P,Other,Yes Bank,117,1,0.85,492.0,LOW RISK
+Karnataka,P2M,Transport,HDFC,119,1,0.84,50.0,LOW RISK
+Delhi,Bill Payment,Shopping,SBI,121,1,0.83,871.0,LOW RISK
+Telangana,P2M,Fuel,HDFC,121,1,0.83,3163.0,LOW RISK
+Andhra Pradesh,P2M,Grocery,PNB,121,1,0.83,1709.0,LOW RISK
+Delhi,P2P,Utilities,SBI,242,2,0.83,4678.0,LOW RISK
+Telangana,P2M,Food,Yes Bank,121,1,0.83,633.0,LOW RISK
+West Bengal,P2M,Entertainment,SBI,122,1,0.82,293.0,LOW RISK
+Delhi,P2P,Fuel,IndusInd,122,1,0.82,396.0,LOW RISK
+Karnataka,P2M,Fuel,IndusInd,122,1,0.82,5990.0,LOW RISK
+Karnataka,P2M,Food,Kotak,123,1,0.81,152.0,LOW RISK
+Karnataka,P2P,Entertainment,ICICI,123,1,0.81,376.0,LOW RISK
+Karnataka,Bill Payment,Shopping,SBI,124,1,0.81,1354.0,LOW RISK
+Karnataka,P2M,Fuel,PNB,124,1,0.81,637.0,LOW RISK
+Rajasthan,P2M,Grocery,PNB,124,1,0.81,1323.0,LOW RISK
+Delhi,P2M,Food,Axis,125,1,0.8,346.0,LOW RISK
+Maharashtra,P2M,Shopping,Kotak,125,1,0.8,2852.0,LOW RISK
+Maharashtra,P2M,Entertainment,ICICI,125,1,0.8,319.0,LOW RISK
+Andhra Pradesh,P2P,Shopping,ICICI,125,1,0.8,847.0,LOW RISK
+Andhra Pradesh,P2M,Grocery,IndusInd,125,1,0.8,3002.0,LOW RISK
+Tamil Nadu,P2P,Food,HDFC,254,2,0.79,538.0,LOW RISK
+Gujarat,P2P,Food,PNB,126,1,0.79,162.0,LOW RISK
+Rajasthan,P2P,Food,IndusInd,127,1,0.79,287.0,LOW RISK
+Tamil Nadu,P2P,Other,PNB,128,1,0.78,583.0,LOW RISK
+Rajasthan,P2M,Food,ICICI,129,1,0.78,116.0,LOW RISK
+Uttar Pradesh,P2M,Grocery,ICICI,256,2,0.78,4181.0,LOW RISK
+Uttar Pradesh,P2M,Food,Kotak,129,1,0.78,114.0,LOW RISK
+Uttar Pradesh,P2M,Transport,HDFC,128,1,0.78,54.0,LOW RISK
+Telangana,P2M,Grocery,HDFC,256,2,0.78,524.0,LOW RISK
+Karnataka,P2M,Shopping,Axis,130,1,0.77,594.0,LOW RISK
+Uttar Pradesh,P2M,Shopping,IndusInd,130,1,0.77,6716.0,LOW RISK
+Telangana,P2P,Healthcare,SBI,130,1,0.77,218.0,LOW RISK
+Gujarat,P2P,Shopping,ICICI,131,1,0.76,5295.0,LOW RISK
+Telangana,P2P,Shopping,Axis,131,1,0.76,2701.0,LOW RISK
+Delhi,P2M,Shopping,ICICI,131,1,0.76,9074.0,LOW RISK
+West Bengal,P2M,Transport,SBI,133,1,0.75,888.0,LOW RISK
+Maharashtra,P2P,Entertainment,Axis,133,1,0.75,773.0,LOW RISK
+Gujarat,P2M,Grocery,PNB,136,1,0.74,2976.0,LOW RISK
+Tamil Nadu,P2P,Food,Kotak,136,1,0.74,109.0,LOW RISK
+Maharashtra,P2P,Grocery,ICICI,407,3,0.74,3604.0,LOW RISK
+Tamil Nadu,P2M,Fuel,HDFC,137,1,0.73,505.0,LOW RISK
+Maharashtra,P2P,Food,IndusInd,273,2,0.73,586.0,LOW RISK
+Karnataka,P2P,Transport,SBI,278,2,0.72,266.0,LOW RISK
+Maharashtra,Bill Payment,Other,SBI,138,1,0.72,3841.0,LOW RISK
+Maharashtra,P2P,Other,Kotak,139,1,0.72,1477.0,LOW RISK
+Telangana,P2M,Food,PNB,138,1,0.72,1358.0,LOW RISK
+Delhi,P2P,Fuel,ICICI,142,1,0.7,2262.0,LOW RISK
+West Bengal,Bill Payment,Grocery,SBI,143,1,0.7,766.0,LOW RISK
+Tamil Nadu,P2M,Grocery,Kotak,145,1,0.69,644.0,LOW RISK
+Maharashtra,Bill Payment,Grocery,SBI,288,2,0.69,2040.0,LOW RISK
+Maharashtra,P2P,Fuel,Yes Bank,145,1,0.69,2207.0,LOW RISK
+Telangana,P2P,Shopping,ICICI,145,1,0.69,6008.0,LOW RISK
+Maharashtra,P2M,Shopping,IndusInd,146,1,0.68,378.0,LOW RISK
+Karnataka,P2P,Shopping,Axis,146,1,0.68,1504.0,LOW RISK
+Andhra Pradesh,P2M,Food,HDFC,149,1,0.67,1093.0,LOW RISK
+Rajasthan,P2M,Transport,SBI,150,1,0.67,120.0,LOW RISK
+Uttar Pradesh,P2M,Food,IndusInd,151,1,0.66,986.0,LOW RISK
+Maharashtra,P2M,Shopping,PNB,154,1,0.65,1390.0,LOW RISK
+Uttar Pradesh,P2M,Food,Axis,154,1,0.65,1118.0,LOW RISK
+Delhi,P2P,Grocery,Kotak,155,1,0.65,2244.0,LOW RISK
+Uttar Pradesh,P2M,Shopping,SBI,306,2,0.65,5171.0,LOW RISK
+Telangana,P2M,Transport,SBI,155,1,0.65,44.0,LOW RISK
+Rajasthan,Bill Payment,Grocery,SBI,154,1,0.65,656.0,LOW RISK
+Maharashtra,P2M,Grocery,ICICI,314,2,0.64,1934.0,LOW RISK
+Maharashtra,P2P,Transport,ICICI,156,1,0.64,90.0,LOW RISK
+Delhi,P2M,Grocery,Yes Bank,160,1,0.63,2398.0,LOW RISK
+Maharashtra,Bill Payment,Fuel,SBI,160,1,0.63,618.0,LOW RISK
+West Bengal,P2P,Grocery,SBI,474,3,0.63,5207.0,LOW RISK
+Telangana,P2P,Fuel,HDFC,158,1,0.63,5341.0,LOW RISK
+Karnataka,P2M,Food,PNB,158,1,0.63,292.0,LOW RISK
+Karnataka,P2P,Entertainment,HDFC,162,1,0.62,309.0,LOW RISK
+Karnataka,P2M,Food,IndusInd,164,1,0.61,203.0,LOW RISK
+Uttar Pradesh,P2P,Shopping,IndusInd,164,1,0.61,6319.0,LOW RISK
+Rajasthan,P2P,Grocery,Axis,163,1,0.61,547.0,LOW RISK
+West Bengal,P2M,Utilities,SBI,168,1,0.6,9414.0,LOW RISK
+Rajasthan,P2P,Food,ICICI,166,1,0.6,1221.0,LOW RISK
+Karnataka,P2P,Utilities,ICICI,167,1,0.6,3512.0,LOW RISK
+Gujarat,Bill Payment,Grocery,SBI,167,1,0.6,292.0,LOW RISK
+Andhra Pradesh,P2P,Shopping,HDFC,168,1,0.6,3586.0,LOW RISK
+Karnataka,P2M,Food,Yes Bank,167,1,0.6,123.0,LOW RISK
+Uttar Pradesh,P2P,Transport,HDFC,167,1,0.6,148.0,LOW RISK
+Karnataka,P2P,Fuel,SBI,332,2,0.6,744.0,LOW RISK
+Telangana,P2M,Shopping,HDFC,169,1,0.59,211.0,LOW RISK
+Delhi,P2P,Food,Axis,170,1,0.59,570.0,LOW RISK
+Andhra Pradesh,P2M,Grocery,ICICI,172,1,0.58,3206.0,LOW RISK
+Karnataka,P2P,Transport,HDFC,171,1,0.58,345.0,LOW RISK
+Maharashtra,P2M,Shopping,Yes Bank,173,1,0.58,5857.0,LOW RISK
+Uttar Pradesh,P2P,Food,SBI,521,3,0.58,1922.0,LOW RISK
+Tamil Nadu,P2P,Food,IndusInd,172,1,0.58,289.0,LOW RISK
+Maharashtra,P2M,Healthcare,SBI,173,1,0.58,273.0,LOW RISK
+Gujarat,P2P,Food,SBI,346,2,0.58,1079.0,LOW RISK
+Tamil Nadu,P2M,Grocery,IndusInd,173,1,0.58,156.0,LOW RISK
+Karnataka,P2M,Grocery,Kotak,172,1,0.58,374.0,LOW RISK
+Gujarat,P2M,Fuel,SBI,173,1,0.58,4283.0,LOW RISK
+Gujarat,P2P,Transport,SBI,171,1,0.58,40.0,LOW RISK
+Andhra Pradesh,P2P,Entertainment,SBI,171,1,0.58,840.0,LOW RISK
+Maharashtra,P2P,Grocery,Axis,350,2,0.57,1304.0,LOW RISK
+Uttar Pradesh,P2P,Food,Kotak,174,1,0.57,375.0,LOW RISK
+Uttar Pradesh,P2M,Fuel,HDFC,179,1,0.56,568.0,LOW RISK
+Uttar Pradesh,P2P,Other,HDFC,177,1,0.56,205.0,LOW RISK
+Andhra Pradesh,P2M,Fuel,SBI,181,1,0.55,2366.0,LOW RISK
+Gujarat,P2M,Grocery,SBI,364,2,0.55,2090.0,LOW RISK
+Delhi,P2P,Other,HDFC,184,1,0.54,276.0,LOW RISK
+West Bengal,P2P,Grocery,PNB,185,1,0.54,75.0,LOW RISK
+Maharashtra,P2P,Entertainment,SBI,367,2,0.54,742.0,LOW RISK
+Rajasthan,P2P,Grocery,Yes Bank,186,1,0.54,973.0,LOW RISK
+Rajasthan,P2M,Fuel,SBI,189,1,0.53,1442.0,LOW RISK
+Andhra Pradesh,P2P,Utilities,SBI,190,1,0.53,3043.0,LOW RISK
+West Bengal,P2M,Grocery,SBI,378,2,0.53,1944.0,LOW RISK
+Maharashtra,P2P,Shopping,Axis,190,1,0.53,3347.0,LOW RISK
+Gujarat,P2P,Entertainment,SBI,191,1,0.52,423.0,LOW RISK
+Andhra Pradesh,P2M,Other,SBI,192,1,0.52,863.0,LOW RISK
+Telangana,P2P,Transport,SBI,194,1,0.52,214.0,LOW RISK
+Maharashtra,P2P,Other,Axis,194,1,0.52,450.0,LOW RISK
+Maharashtra,P2M,Food,PNB,194,1,0.52,1801.0,LOW RISK
+Delhi,P2M,Other,SBI,196,1,0.51,158.0,LOW RISK
+Gujarat,P2M,Shopping,SBI,196,1,0.51,5275.0,LOW RISK
+Uttar Pradesh,P2P,Food,Axis,195,1,0.51,807.0,LOW RISK
+Tamil Nadu,P2P,Transport,SBI,197,1,0.51,242.0,LOW RISK
+Rajasthan,P2P,Grocery,ICICI,199,1,0.5,1237.0,LOW RISK
+Delhi,P2P,Grocery,PNB,205,1,0.49,405.0,LOW RISK
+Telangana,P2M,Other,SBI,205,1,0.49,875.0,LOW RISK
+Karnataka,P2P,Food,Yes Bank,210,1,0.48,107.0,LOW RISK
+West Bengal,P2P,Grocery,ICICI,209,1,0.48,1631.0,LOW RISK
+Uttar Pradesh,P2M,Grocery,IndusInd,212,1,0.47,4224.0,LOW RISK
+Karnataka,P2P,Food,PNB,211,1,0.47,222.0,LOW RISK
+Karnataka,P2M,Grocery,Yes Bank,215,1,0.47,160.0,LOW RISK
+Karnataka,P2M,Transport,SBI,217,1,0.46,79.0,LOW RISK
+Maharashtra,P2M,Food,ICICI,216,1,0.46,72.0,LOW RISK
+Maharashtra,P2P,Food,Kotak,224,1,0.45,371.0,LOW RISK
+Karnataka,P2M,Utilities,SBI,220,1,0.45,162.0,LOW RISK
+Karnataka,P2P,Other,HDFC,221,1,0.45,283.0,LOW RISK
+Uttar Pradesh,P2M,Food,HDFC,220,1,0.45,64.0,LOW RISK
+Maharashtra,P2P,Entertainment,HDFC,220,1,0.45,113.0,LOW RISK
+Uttar Pradesh,P2P,Grocery,Kotak,220,1,0.45,1763.0,LOW RISK
+Rajasthan,P2P,Grocery,SBI,449,2,0.45,4953.0,LOW RISK
+Andhra Pradesh,P2P,Other,SBI,225,1,0.44,248.0,LOW RISK
+Maharashtra,P2M,Grocery,Axis,226,1,0.44,826.0,LOW RISK
+Maharashtra,P2P,Fuel,SBI,454,2,0.44,781.0,LOW RISK
+Karnataka,Bill Payment,Grocery,SBI,235,1,0.43,729.0,LOW RISK
+Maharashtra,P2P,Other,SBI,465,2,0.43,1117.0,LOW RISK
+Delhi,P2M,Fuel,SBI,239,1,0.42,275.0,LOW RISK
+Telangana,P2P,Other,SBI,244,1,0.41,547.0,LOW RISK
+Maharashtra,P2P,Food,PNB,244,1,0.41,1381.0,LOW RISK
+Maharashtra,P2P,Utilities,HDFC,245,1,0.41,3104.0,LOW RISK
+Delhi,P2P,Food,HDFC,252,1,0.4,483.0,LOW RISK
+Karnataka,P2M,Fuel,SBI,251,1,0.4,1476.0,LOW RISK
+Karnataka,P2P,Grocery,Yes Bank,251,1,0.4,281.0,LOW RISK
+Karnataka,P2M,Grocery,ICICI,248,1,0.4,95.0,LOW RISK
+Maharashtra,P2P,Food,Yes Bank,253,1,0.4,522.0,LOW RISK
+Rajasthan,P2P,Grocery,HDFC,259,1,0.39,2368.0,LOW RISK
+Maharashtra,P2M,Shopping,HDFC,262,1,0.38,2780.0,LOW RISK
+Telangana,P2P,Grocery,ICICI,275,1,0.36,202.0,LOW RISK
+Uttar Pradesh,P2P,Grocery,Axis,276,1,0.36,1088.0,LOW RISK
+Karnataka,P2P,Utilities,SBI,288,1,0.35,753.0,LOW RISK
+Uttar Pradesh,P2P,Transport,SBI,289,1,0.35,321.0,LOW RISK
+Delhi,P2P,Grocery,ICICI,298,1,0.34,2077.0,LOW RISK
+Maharashtra,P2P,Food,ICICI,299,1,0.33,322.0,LOW RISK
+Uttar Pradesh,P2P,Entertainment,SBI,300,1,0.33,77.0,LOW RISK
+Delhi,P2P,Grocery,HDFC,316,1,0.32,1651.0,LOW RISK
+Rajasthan,P2P,Food,SBI,316,1,0.32,971.0,LOW RISK
+Delhi,P2M,Food,SBI,323,1,0.31,609.0,LOW RISK
+Uttar Pradesh,P2P,Fuel,SBI,325,1,0.31,609.0,LOW RISK
+Andhra Pradesh,P2M,Grocery,SBI,332,1,0.3,162.0,LOW RISK
+Maharashtra,P2P,Grocery,PNB,350,1,0.29,510.0,LOW RISK
+Karnataka,P2P,Grocery,ICICI,346,1,0.29,1534.0,LOW RISK
+Karnataka,P2P,Grocery,SBI,685,2,0.29,2357.0,LOW RISK
+Delhi,P2P,Shopping,SBI,339,1,0.29,214.0,LOW RISK
+Karnataka,P2P,Other,SBI,342,1,0.29,403.0,LOW RISK
+Rajasthan,P2M,Grocery,SBI,363,1,0.28,356.0,LOW RISK
+Telangana,P2P,Food,SBI,374,1,0.27,520.0,LOW RISK
+Tamil Nadu,P2P,Grocery,HDFC,366,1,0.27,193.0,LOW RISK
+Delhi,P2P,Food,SBI,382,1,0.26,312.0,LOW RISK
+Telangana,P2M,Grocery,SBI,390,1,0.26,1023.0,LOW RISK
+Karnataka,P2M,Food,SBI,403,1,0.25,621.0,LOW RISK
+Delhi,P2M,Grocery,SBI,433,1,0.23,2441.0,LOW RISK
+Gujarat,P2P,Grocery,SBI,450,1,0.22,169.0,LOW RISK
+Karnataka,P2M,Grocery,SBI,497,1,0.2,179.0,LOW RISK
+Andhra Pradesh,P2P,Grocery,SBI,488,1,0.2,232.0,LOW RISK
+Telangana,P2P,Grocery,SBI,499,1,0.2,1137.0,LOW RISK
+Maharashtra,P2M,Food,SBI,511,1,0.2,301.0,LOW RISK
+Delhi,P2P,Grocery,SBI,538,1,0.19,957.0,LOW RISK
+Tamil Nadu,P2P,Grocery,SBI,563,1,0.18,3112.0,LOW RISK
+Maharashtra,P2P,Food,SBI,598,1,0.17,115.0,LOW RISK
+Gujarat,Bill Payment,Healthcare,Kotak,6,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Food,PNB,94,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Utilities,PNB,7,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Other,Axis,8,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Shopping,PNB,14,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Entertainment,SBI,70,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Grocery,HDFC,58,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Healthcare,ICICI,39,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Grocery,PNB,28,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Grocery,Kotak,54,0,0.0,0.0,LOW RISK
+Telangana,P2P,Entertainment,IndusInd,81,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Utilities,HDFC,12,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Transport,ICICI,56,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Food,Yes Bank,39,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Shopping,PNB,14,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Healthcare,PNB,7,0,0.0,0.0,LOW RISK
+Telangana,P2P,Transport,Axis,73,0,0.0,0.0,LOW RISK
+Telangana,P2P,Food,ICICI,177,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Food,ICICI,25,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Shopping,ICICI,100,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Utilities,Axis,19,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Education,Axis,4,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Grocery,IndusInd,27,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Shopping,SBI,405,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Food,SBI,45,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Entertainment,Kotak,20,0,0.0,0.0,LOW RISK
+Delhi,P2M,Food,ICICI,155,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Transport,ICICI,9,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Food,PNB,15,0,0.0,0.0,LOW RISK
+Delhi,P2M,Fuel,HDFC,148,0,0.0,0.0,LOW RISK
+Delhi,P2P,Shopping,ICICI,131,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Fuel,Yes Bank,45,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Healthcare,Yes Bank,46,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Fuel,ICICI,80,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Education,Yes Bank,8,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Education,Kotak,5,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Utilities,IndusInd,19,0,0.0,0.0,LOW RISK
+Telangana,P2P,Grocery,IndusInd,224,0,0.0,0.0,LOW RISK
+Delhi,P2M,Food,IndusInd,135,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Shopping,SBI,40,0,0.0,0.0,LOW RISK
+Telangana,P2P,Entertainment,Axis,67,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Shopping,Yes Bank,64,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Fuel,Yes Bank,11,0,0.0,0.0,LOW RISK
+Delhi,P2M,Healthcare,Yes Bank,46,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Education,ICICI,2,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Utilities,Yes Bank,22,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Shopping,SBI,303,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Education,SBI,34,0,0.0,0.0,LOW RISK
+Telangana,P2M,Healthcare,HDFC,76,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Grocery,PNB,22,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Grocery,HDFC,187,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Entertainment,Yes Bank,10,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Transport,Axis,11,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Education,SBI,12,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Grocery,HDFC,359,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Utilities,Kotak,24,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Food,Yes Bank,24,0,0.0,0.0,LOW RISK
+Delhi,P2M,Education,PNB,16,0,0.0,0.0,LOW RISK
+Delhi,P2P,Education,IndusInd,37,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Healthcare,Axis,15,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Shopping,IndusInd,21,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Fuel,IndusInd,95,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Fuel,IndusInd,89,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Other,ICICI,12,0,0.0,0.0,LOW RISK
+Delhi,P2M,Fuel,IndusInd,84,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Grocery,HDFC,98,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Healthcare,Yes Bank,31,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Healthcare,IndusInd,20,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Other,ICICI,81,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Healthcare,SBI,108,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Transport,Yes Bank,26,0,0.0,0.0,LOW RISK
+Delhi,P2M,Food,Yes Bank,106,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Shopping,SBI,35,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Other,Kotak,107,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Other,Yes Bank,11,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Education,Kotak,6,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Fuel,PNB,74,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Utilities,Axis,8,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Entertainment,PNB,17,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Shopping,HDFC,124,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Fuel,Kotak,35,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Utilities,IndusInd,92,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Utilities,IndusInd,38,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Education,HDFC,4,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Transport,ICICI,11,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Entertainment,IndusInd,51,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Healthcare,ICICI,9,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Food,PNB,69,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Grocery,HDFC,391,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Grocery,PNB,268,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Other,HDFC,100,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Fuel,PNB,90,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Food,IndusInd,118,0,0.0,0.0,LOW RISK
+Telangana,P2P,Fuel,ICICI,117,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Grocery,PNB,98,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Food,ICICI,149,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Entertainment,IndusInd,4,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Healthcare,HDFC,35,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Entertainment,SBI,17,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Grocery,SBI,143,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Shopping,PNB,37,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Transport,Yes Bank,81,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Food,Kotak,54,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Utilities,Axis,9,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Education,IndusInd,13,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Entertainment,IndusInd,90,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Entertainment,IndusInd,43,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Education,IndusInd,4,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Shopping,HDFC,86,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Education,PNB,3,0,0.0,0.0,LOW RISK
+Telangana,P2M,Entertainment,ICICI,91,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Transport,PNB,40,0,0.0,0.0,LOW RISK
+Delhi,P2P,Utilities,Kotak,72,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Utilities,PNB,66,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Fuel,ICICI,85,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Education,Kotak,8,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Utilities,PNB,11,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Education,Yes Bank,26,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Transport,Axis,11,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Other,ICICI,9,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Other,Kotak,5,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Utilities,PNB,13,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Food,Yes Bank,157,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Healthcare,SBI,13,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Grocery,Axis,70,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Healthcare,SBI,54,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Fuel,HDFC,189,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Other,PNB,115,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Shopping,Yes Bank,32,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Entertainment,Kotak,41,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Utilities,ICICI,70,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Other,Axis,15,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Education,Kotak,2,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Entertainment,HDFC,54,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Shopping,Kotak,25,0,0.0,0.0,LOW RISK
+Telangana,P2P,Shopping,PNB,115,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Utilities,PNB,41,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Other,IndusInd,69,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Healthcare,Yes Bank,14,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Other,Kotak,48,0,0.0,0.0,LOW RISK
+Telangana,P2M,Utilities,PNB,70,0,0.0,0.0,LOW RISK
+Telangana,P2M,Utilities,Kotak,56,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Grocery,HDFC,278,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Utilities,SBI,67,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Shopping,Kotak,7,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Transport,PNB,13,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Shopping,Yes Bank,14,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Other,PNB,131,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Other,Yes Bank,9,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Education,Kotak,1,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Healthcare,Kotak,5,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Transport,Yes Bank,31,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Food,PNB,122,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Transport,SBI,19,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Entertainment,Yes Bank,4,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Transport,IndusInd,32,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Healthcare,ICICI,16,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Transport,PNB,8,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Education,Axis,42,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Food,Kotak,32,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Food,IndusInd,19,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Grocery,Axis,40,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Utilities,Yes Bank,51,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Grocery,PNB,25,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Utilities,Axis,88,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Education,Axis,31,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Healthcare,PNB,44,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Transport,Yes Bank,80,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Utilities,PNB,119,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Utilities,Yes Bank,42,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Shopping,Axis,93,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Education,Yes Bank,4,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Utilities,HDFC,32,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Education,Kotak,3,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Food,Axis,50,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Fuel,Axis,43,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Grocery,PNB,272,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Food,Yes Bank,94,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Healthcare,ICICI,15,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Healthcare,Yes Bank,44,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Utilities,ICICI,14,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Fuel,PNB,136,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Education,Kotak,20,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Entertainment,Axis,33,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Shopping,IndusInd,107,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Other,Axis,15,0,0.0,0.0,LOW RISK
+Delhi,P2M,Education,HDFC,33,0,0.0,0.0,LOW RISK
+Telangana,P2P,Grocery,PNB,203,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Transport,IndusInd,66,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Grocery,HDFC,474,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Shopping,ICICI,130,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Shopping,IndusInd,133,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Fuel,HDFC,28,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Transport,PNB,77,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Entertainment,SBI,66,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Grocery,ICICI,24,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Entertainment,HDFC,34,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Healthcare,SBI,47,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Entertainment,HDFC,29,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Shopping,Yes Bank,91,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Food,SBI,522,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Grocery,Axis,85,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Utilities,SBI,274,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Grocery,ICICI,113,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Transport,Yes Bank,61,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Utilities,SBI,69,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Healthcare,PNB,48,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Fuel,Yes Bank,59,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Education,HDFC,1,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Other,Yes Bank,33,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Utilities,Kotak,3,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Transport,Axis,73,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Healthcare,HDFC,5,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Utilities,PNB,17,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Healthcare,Axis,6,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Grocery,IndusInd,104,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Other,Axis,46,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Transport,SBI,267,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Shopping,HDFC,175,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Food,ICICI,27,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Entertainment,PNB,82,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Grocery,SBI,165,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Other,HDFC,147,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Fuel,HDFC,61,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Food,HDFC,202,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Entertainment,Yes Bank,73,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Shopping,ICICI,15,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Grocery,ICICI,151,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Healthcare,ICICI,48,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Other,Yes Bank,15,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Healthcare,HDFC,20,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Education,Yes Bank,1,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Education,ICICI,17,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Shopping,PNB,162,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Shopping,HDFC,17,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Shopping,IndusInd,73,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Shopping,ICICI,64,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Fuel,Axis,89,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Shopping,SBI,46,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Shopping,PNB,9,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Grocery,Axis,58,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Entertainment,PNB,22,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Utilities,HDFC,14,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Grocery,Kotak,17,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Fuel,ICICI,16,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Healthcare,PNB,21,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Entertainment,Yes Bank,59,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Transport,Yes Bank,32,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Grocery,ICICI,74,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Utilities,PNB,33,0,0.0,0.0,LOW RISK
+Delhi,P2P,Food,IndusInd,183,0,0.0,0.0,LOW RISK
+Telangana,P2M,Utilities,HDFC,105,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Utilities,SBI,66,0,0.0,0.0,LOW RISK
+Delhi,P2P,Education,Axis,34,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Healthcare,Kotak,7,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Other,Axis,106,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Utilities,Kotak,15,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Education,PNB,17,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Healthcare,Yes Bank,22,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Grocery,SBI,62,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Grocery,ICICI,39,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Food,SBI,354,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Healthcare,IndusInd,7,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Food,SBI,105,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Food,Kotak,172,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Education,IndusInd,39,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Transport,ICICI,64,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Healthcare,IndusInd,68,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Education,PNB,14,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Food,IndusInd,45,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Transport,ICICI,81,0,0.0,0.0,LOW RISK
+Delhi,P2P,Education,SBI,94,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Entertainment,PNB,21,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Healthcare,IndusInd,48,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Other,HDFC,61,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Healthcare,SBI,40,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Healthcare,Axis,15,0,0.0,0.0,LOW RISK
+Telangana,P2P,Grocery,HDFC,328,0,0.0,0.0,LOW RISK
+Delhi,P2P,Education,Kotak,33,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Healthcare,ICICI,3,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Grocery,Axis,136,0,0.0,0.0,LOW RISK
+Telangana,P2P,Other,HDFC,140,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Fuel,Axis,18,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Healthcare,Axis,3,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Transport,Kotak,28,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Shopping,Yes Bank,45,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Grocery,IndusInd,190,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Healthcare,HDFC,28,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Shopping,PNB,98,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Grocery,IndusInd,262,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Grocery,ICICI,98,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Education,Axis,42,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Shopping,IndusInd,14,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Grocery,Yes Bank,214,0,0.0,0.0,LOW RISK
+Delhi,P2M,Utilities,ICICI,110,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Education,PNB,4,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Fuel,PNB,21,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Utilities,IndusInd,119,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Food,Kotak,14,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Healthcare,Yes Bank,58,0,0.0,0.0,LOW RISK
+Telangana,P2P,Education,SBI,81,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Healthcare,IndusInd,35,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Transport,ICICI,74,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Fuel,HDFC,14,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Food,Axis,116,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Education,PNB,36,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Grocery,HDFC,295,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Utilities,PNB,5,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Grocery,PNB,44,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Healthcare,Axis,5,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Entertainment,ICICI,17,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Healthcare,HDFC,10,0,0.0,0.0,LOW RISK
+Delhi,P2P,Transport,PNB,92,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Shopping,SBI,118,0,0.0,0.0,LOW RISK
+Delhi,P2M,Food,HDFC,196,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Healthcare,HDFC,5,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Grocery,ICICI,270,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Healthcare,Kotak,32,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Transport,Kotak,84,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Entertainment,IndusInd,94,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Grocery,HDFC,29,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Food,IndusInd,18,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Other,HDFC,110,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Transport,PNB,44,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Healthcare,Axis,12,0,0.0,0.0,LOW RISK
+Delhi,P2P,Healthcare,HDFC,88,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Shopping,IndusInd,59,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Healthcare,Yes Bank,17,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Fuel,Axis,27,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Education,IndusInd,17,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Utilities,SBI,75,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Other,Yes Bank,31,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Fuel,PNB,31,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Education,SBI,24,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Fuel,PNB,98,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Transport,SBI,32,0,0.0,0.0,LOW RISK
+Delhi,P2M,Shopping,PNB,127,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Transport,HDFC,42,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Fuel,HDFC,50,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Food,HDFC,406,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Healthcare,Yes Bank,12,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Food,SBI,313,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Utilities,HDFC,45,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Utilities,SBI,28,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Food,ICICI,219,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Education,Axis,25,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Entertainment,PNB,80,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Education,HDFC,33,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Education,SBI,17,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Grocery,Yes Bank,189,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Entertainment,HDFC,32,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Shopping,IndusInd,29,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Food,Axis,23,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Transport,HDFC,102,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Healthcare,PNB,49,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Fuel,IndusInd,50,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Entertainment,IndusInd,33,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Grocery,IndusInd,46,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Utilities,Kotak,5,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Utilities,ICICI,42,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Fuel,Axis,114,0,0.0,0.0,LOW RISK
+Telangana,P2P,Transport,Yes Bank,73,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Other,PNB,34,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Healthcare,IndusInd,19,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Food,SBI,120,0,0.0,0.0,LOW RISK
+Telangana,P2M,Education,Kotak,18,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Utilities,SBI,235,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Other,HDFC,110,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Grocery,PNB,217,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Transport,IndusInd,27,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Utilities,Kotak,33,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Shopping,PNB,90,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Education,HDFC,2,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Grocery,Axis,29,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Education,Axis,32,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Fuel,IndusInd,11,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Shopping,Kotak,160,0,0.0,0.0,LOW RISK
+Telangana,P2M,Entertainment,PNB,57,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Entertainment,Axis,69,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Transport,SBI,30,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Entertainment,Kotak,27,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Other,ICICI,37,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Shopping,ICICI,21,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Shopping,PNB,16,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Grocery,IndusInd,72,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Other,Kotak,58,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Shopping,PNB,26,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Healthcare,Yes Bank,43,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Other,Yes Bank,50,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Grocery,PNB,175,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Education,HDFC,68,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Utilities,Kotak,58,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Healthcare,HDFC,9,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Utilities,Yes Bank,6,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Shopping,PNB,61,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Education,Yes Bank,43,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Healthcare,Axis,14,0,0.0,0.0,LOW RISK
+Telangana,P2M,Grocery,Yes Bank,146,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Shopping,Axis,125,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Entertainment,Axis,9,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Utilities,SBI,313,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Shopping,IndusInd,114,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Fuel,Yes Bank,10,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Entertainment,SBI,44,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Other,Kotak,74,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Utilities,PNB,73,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Healthcare,SBI,64,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Entertainment,Axis,74,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Healthcare,Kotak,19,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Entertainment,Axis,23,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Utilities,Kotak,10,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Food,HDFC,30,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Education,SBI,61,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Shopping,Yes Bank,142,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Utilities,Axis,75,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Transport,IndusInd,36,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Utilities,IndusInd,8,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Transport,SBI,27,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Utilities,Yes Bank,8,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Healthcare,Axis,33,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Transport,SBI,162,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Shopping,Axis,152,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Entertainment,Axis,69,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Shopping,PNB,45,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Grocery,Axis,17,0,0.0,0.0,LOW RISK
+Delhi,P2M,Other,Axis,83,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Education,SBI,17,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Fuel,SBI,49,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Fuel,HDFC,7,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Shopping,ICICI,50,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Grocery,Axis,25,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Shopping,ICICI,30,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Grocery,IndusInd,27,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Food,Yes Bank,15,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Fuel,ICICI,44,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Grocery,HDFC,399,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Transport,Axis,65,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Entertainment,Yes Bank,10,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Other,Axis,92,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Education,HDFC,43,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Other,ICICI,202,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Transport,ICICI,15,0,0.0,0.0,LOW RISK
+Delhi,P2P,Grocery,Yes Bank,237,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Transport,ICICI,62,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Shopping,Axis,38,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Fuel,Kotak,13,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Education,ICICI,3,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Grocery,SBI,52,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Entertainment,Kotak,19,0,0.0,0.0,LOW RISK
+Delhi,P2P,Transport,SBI,225,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Healthcare,Axis,73,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Transport,Kotak,7,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Transport,HDFC,9,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Transport,ICICI,127,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Fuel,SBI,203,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Fuel,PNB,20,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Entertainment,Kotak,17,0,0.0,0.0,LOW RISK
+Telangana,P2M,Healthcare,SBI,107,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Grocery,PNB,166,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Other,SBI,167,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Shopping,ICICI,185,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Fuel,ICICI,12,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Utilities,IndusInd,39,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Education,HDFC,53,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Other,HDFC,94,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Healthcare,HDFC,14,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Transport,PNB,24,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Fuel,PNB,63,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Healthcare,IndusInd,25,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Food,ICICI,172,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Shopping,SBI,46,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Shopping,ICICI,81,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Other,ICICI,4,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Food,Kotak,16,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Education,SBI,6,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Utilities,Axis,16,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Transport,SBI,15,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Education,PNB,6,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Food,HDFC,296,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Utilities,Kotak,52,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Fuel,Kotak,90,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Education,Yes Bank,11,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Transport,IndusInd,7,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Utilities,PNB,63,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Entertainment,IndusInd,68,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Food,Axis,18,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Fuel,PNB,74,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Fuel,Axis,18,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Healthcare,SBI,115,0,0.0,0.0,LOW RISK
+Telangana,P2P,Healthcare,HDFC,87,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Other,IndusInd,17,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Fuel,Kotak,80,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Fuel,HDFC,166,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Fuel,Axis,9,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Healthcare,Yes Bank,1,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Healthcare,Axis,56,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Other,ICICI,86,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Other,PNB,150,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Food,Yes Bank,104,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Healthcare,Yes Bank,6,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Fuel,SBI,33,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Transport,PNB,70,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Education,HDFC,21,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Transport,ICICI,27,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Grocery,ICICI,87,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Fuel,ICICI,21,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Education,Axis,4,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Utilities,Axis,127,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Education,Yes Bank,35,0,0.0,0.0,LOW RISK
+Delhi,P2P,Shopping,Kotak,98,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Entertainment,PNB,3,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Fuel,Kotak,100,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Transport,HDFC,124,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Other,Axis,76,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Food,IndusInd,17,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Shopping,Kotak,112,0,0.0,0.0,LOW RISK
+Telangana,P2P,Other,ICICI,128,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Other,PNB,11,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Food,SBI,124,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Food,Yes Bank,85,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Other,ICICI,65,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Education,SBI,20,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Education,ICICI,3,0,0.0,0.0,LOW RISK
+Telangana,P2P,Fuel,PNB,85,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Healthcare,IndusInd,59,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Entertainment,HDFC,45,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Other,IndusInd,36,0,0.0,0.0,LOW RISK
+Delhi,P2M,Grocery,IndusInd,160,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Utilities,Yes Bank,103,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Transport,Kotak,4,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Transport,HDFC,8,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Transport,Kotak,27,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Fuel,Kotak,82,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Fuel,Yes Bank,16,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Healthcare,SBI,18,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Shopping,SBI,216,0,0.0,0.0,LOW RISK
+Telangana,P2M,Shopping,SBI,229,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Healthcare,SBI,15,0,0.0,0.0,LOW RISK
+Telangana,P2P,Food,HDFC,218,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Grocery,PNB,64,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Transport,Axis,64,0,0.0,0.0,LOW RISK
+Telangana,P2M,Entertainment,IndusInd,67,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Shopping,ICICI,161,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Other,HDFC,19,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Education,HDFC,12,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Other,SBI,153,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Fuel,Yes Bank,82,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Education,ICICI,39,0,0.0,0.0,LOW RISK
+Telangana,P2M,Transport,Kotak,52,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Fuel,Axis,32,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Entertainment,ICICI,17,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Food,Yes Bank,47,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Other,PNB,100,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Entertainment,Yes Bank,6,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Grocery,Axis,29,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Utilities,HDFC,30,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Grocery,Kotak,15,0,0.0,0.0,LOW RISK
+Telangana,P2P,Transport,Kotak,67,0,0.0,0.0,LOW RISK
+Delhi,P2P,Food,ICICI,208,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Entertainment,PNB,12,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Entertainment,Kotak,91,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Utilities,HDFC,9,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Food,PNB,162,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Fuel,Kotak,10,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Healthcare,IndusInd,12,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Entertainment,PNB,73,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Utilities,IndusInd,30,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Grocery,Kotak,55,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Grocery,IndusInd,144,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Entertainment,Yes Bank,72,0,0.0,0.0,LOW RISK
+Telangana,P2P,Food,Kotak,109,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Healthcare,Kotak,4,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Food,Yes Bank,51,0,0.0,0.0,LOW RISK
+Telangana,P2M,Food,Axis,138,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Fuel,ICICI,18,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Healthcare,HDFC,7,0,0.0,0.0,LOW RISK
+Delhi,P2P,Fuel,Yes Bank,108,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Food,Axis,45,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Entertainment,Axis,60,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Food,ICICI,22,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Transport,Yes Bank,86,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Grocery,Yes Bank,86,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Healthcare,HDFC,34,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Fuel,Kotak,63,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Food,ICICI,176,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Fuel,Yes Bank,17,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Entertainment,SBI,230,0,0.0,0.0,LOW RISK
+Telangana,P2M,Entertainment,Axis,70,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Healthcare,ICICI,45,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Food,Yes Bank,30,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Healthcare,Yes Bank,35,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Fuel,ICICI,11,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Education,PNB,12,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Utilities,SBI,193,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Healthcare,Yes Bank,18,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Fuel,Yes Bank,72,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Grocery,Kotak,62,0,0.0,0.0,LOW RISK
+Telangana,P2P,Transport,IndusInd,85,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Transport,IndusInd,80,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Transport,Kotak,21,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Entertainment,PNB,84,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Food,PNB,42,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Education,IndusInd,8,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Food,SBI,254,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Other,SBI,217,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Other,IndusInd,11,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Shopping,Axis,38,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Education,HDFC,48,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Healthcare,PNB,24,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Other,HDFC,192,0,0.0,0.0,LOW RISK
+Delhi,P2M,Utilities,PNB,72,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Shopping,Yes Bank,68,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Fuel,Kotak,10,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Healthcare,PNB,68,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Food,HDFC,60,0,0.0,0.0,LOW RISK
+Delhi,P2P,Utilities,IndusInd,71,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Transport,Yes Bank,78,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Shopping,Kotak,13,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Shopping,ICICI,39,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Education,IndusInd,3,0,0.0,0.0,LOW RISK
+Delhi,P2M,Entertainment,HDFC,109,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Transport,SBI,17,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Other,SBI,53,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Healthcare,HDFC,80,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Fuel,Kotak,6,0,0.0,0.0,LOW RISK
+Telangana,P2M,Transport,PNB,48,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Grocery,HDFC,170,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Food,Yes Bank,197,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Food,PNB,19,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Food,ICICI,64,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Entertainment,PNB,98,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Healthcare,HDFC,25,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Entertainment,ICICI,36,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Fuel,Axis,67,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Food,IndusInd,19,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Other,HDFC,48,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Fuel,Axis,115,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Fuel,Yes Bank,26,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Shopping,SBI,199,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Grocery,Yes Bank,39,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Education,SBI,51,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Utilities,Yes Bank,16,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Food,Kotak,77,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Entertainment,ICICI,63,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Fuel,ICICI,36,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Education,SBI,95,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Entertainment,Axis,8,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Entertainment,Kotak,67,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Healthcare,PNB,7,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Entertainment,ICICI,73,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Other,PNB,41,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Entertainment,Axis,33,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Shopping,Kotak,4,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Fuel,Axis,66,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Fuel,ICICI,29,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Shopping,ICICI,31,0,0.0,0.0,LOW RISK
+Delhi,P2P,Healthcare,ICICI,83,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Education,IndusInd,43,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Entertainment,PNB,100,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Grocery,Yes Bank,180,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Utilities,HDFC,128,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Entertainment,PNB,11,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Food,Axis,50,0,0.0,0.0,LOW RISK
+Telangana,P2M,Grocery,Axis,171,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Utilities,HDFC,52,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Food,IndusInd,128,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Utilities,IndusInd,123,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Fuel,Kotak,16,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Healthcare,Kotak,45,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Transport,Kotak,5,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Food,HDFC,33,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Shopping,HDFC,19,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Utilities,ICICI,25,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Other,Kotak,21,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Entertainment,Axis,7,0,0.0,0.0,LOW RISK
+Delhi,P2M,Transport,PNB,58,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Entertainment,Yes Bank,26,0,0.0,0.0,LOW RISK
+Delhi,P2M,Fuel,Yes Bank,95,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Other,Axis,30,0,0.0,0.0,LOW RISK
+Telangana,P2M,Grocery,IndusInd,156,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Other,Kotak,34,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Shopping,ICICI,20,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Food,Kotak,134,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Utilities,Kotak,68,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Grocery,PNB,209,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Utilities,Yes Bank,70,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Healthcare,Kotak,55,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Transport,HDFC,15,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Healthcare,Axis,27,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Transport,Axis,50,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Other,IndusInd,52,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Entertainment,Axis,37,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Education,ICICI,5,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Fuel,Kotak,18,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Other,IndusInd,81,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Transport,ICICI,41,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Other,Kotak,72,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Entertainment,Axis,80,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Utilities,PNB,70,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Education,Axis,2,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Shopping,Yes Bank,36,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Shopping,IndusInd,6,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Healthcare,Axis,51,0,0.0,0.0,LOW RISK
+Telangana,P2M,Healthcare,Kotak,19,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Entertainment,HDFC,147,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Healthcare,HDFC,66,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Food,PNB,45,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Entertainment,Kotak,44,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Entertainment,Kotak,48,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Transport,ICICI,51,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Other,Kotak,19,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Fuel,SBI,249,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Utilities,PNB,72,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Other,SBI,31,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Healthcare,Kotak,31,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Education,Kotak,5,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Entertainment,Axis,84,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Grocery,HDFC,26,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Other,Kotak,44,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Education,PNB,11,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Other,Axis,33,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Healthcare,Kotak,5,0,0.0,0.0,LOW RISK
+Delhi,P2P,Healthcare,Axis,45,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Entertainment,HDFC,131,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Food,PNB,71,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Entertainment,Kotak,15,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Utilities,Axis,32,0,0.0,0.0,LOW RISK
+Telangana,P2P,Shopping,IndusInd,109,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Entertainment,IndusInd,108,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Shopping,Axis,16,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Healthcare,PNB,76,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Education,Axis,26,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Grocery,HDFC,81,0,0.0,0.0,LOW RISK
+Telangana,P2P,Healthcare,PNB,55,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Transport,Yes Bank,39,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Fuel,PNB,143,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Grocery,Axis,129,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Fuel,SBI,27,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Education,SBI,82,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Education,Axis,15,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Other,SBI,37,0,0.0,0.0,LOW RISK
+Telangana,P2P,Utilities,PNB,82,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Entertainment,Kotak,8,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Grocery,ICICI,29,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Transport,IndusInd,34,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Fuel,Axis,29,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Grocery,HDFC,31,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Fuel,HDFC,66,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Utilities,Axis,25,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Healthcare,ICICI,4,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Education,Yes Bank,2,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Education,SBI,13,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Grocery,Yes Bank,26,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Fuel,SBI,98,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Transport,IndusInd,34,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Shopping,IndusInd,18,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Food,IndusInd,119,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Entertainment,Axis,121,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Fuel,Yes Bank,39,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Education,ICICI,10,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Healthcare,IndusInd,45,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Other,IndusInd,92,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Utilities,SBI,20,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Other,Kotak,105,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Other,Axis,40,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Other,Kotak,7,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Utilities,ICICI,103,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Entertainment,Yes Bank,43,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Other,ICICI,141,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Grocery,SBI,253,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Food,Axis,11,0,0.0,0.0,LOW RISK
+Telangana,P2M,Other,IndusInd,72,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Healthcare,ICICI,21,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Food,ICICI,20,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Shopping,Axis,110,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Fuel,ICICI,146,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Education,ICICI,5,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Grocery,ICICI,193,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Food,Yes Bank,105,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Utilities,ICICI,34,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Grocery,SBI,212,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Healthcare,Kotak,10,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Fuel,Yes Bank,6,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Fuel,PNB,174,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Healthcare,IndusInd,19,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Healthcare,IndusInd,48,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Shopping,Kotak,22,0,0.0,0.0,LOW RISK
+Delhi,P2P,Food,Yes Bank,180,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Healthcare,IndusInd,32,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Utilities,IndusInd,16,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Healthcare,Yes Bank,11,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Transport,Axis,30,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Healthcare,SBI,94,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Entertainment,Kotak,50,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Shopping,PNB,106,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Food,HDFC,76,0,0.0,0.0,LOW RISK
+Telangana,P2P,Shopping,SBI,313,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Entertainment,SBI,49,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Entertainment,IndusInd,49,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Grocery,Kotak,23,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Shopping,Axis,12,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Grocery,ICICI,179,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Shopping,Yes Bank,84,0,0.0,0.0,LOW RISK
+Telangana,P2M,Fuel,Axis,70,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Transport,IndusInd,37,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Food,Kotak,116,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Other,Yes Bank,70,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Education,HDFC,4,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Entertainment,ICICI,13,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Utilities,Axis,153,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Shopping,SBI,330,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Healthcare,ICICI,81,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Transport,Kotak,55,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Grocery,Yes Bank,160,0,0.0,0.0,LOW RISK
+Telangana,P2M,Food,HDFC,164,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Grocery,SBI,50,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Transport,Yes Bank,14,0,0.0,0.0,LOW RISK
+Delhi,P2P,Transport,ICICI,104,0,0.0,0.0,LOW RISK
+Telangana,P2M,Education,HDFC,45,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Fuel,SBI,76,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Healthcare,SBI,52,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Utilities,Axis,15,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Healthcare,IndusInd,23,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Transport,IndusInd,74,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Transport,Kotak,15,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Grocery,HDFC,319,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Utilities,Kotak,59,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Food,SBI,43,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Shopping,Kotak,86,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Education,Kotak,29,0,0.0,0.0,LOW RISK
+Telangana,P2P,Grocery,Kotak,173,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Healthcare,PNB,28,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Healthcare,ICICI,55,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Food,Axis,122,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Shopping,Yes Bank,111,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Food,PNB,185,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Healthcare,SBI,64,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Grocery,Yes Bank,278,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Utilities,IndusInd,67,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Shopping,Yes Bank,13,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Other,ICICI,46,0,0.0,0.0,LOW RISK
+Telangana,P2M,Fuel,Yes Bank,74,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Food,Yes Bank,120,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Food,Kotak,10,0,0.0,0.0,LOW RISK
+Telangana,P2M,Education,Yes Bank,15,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Grocery,PNB,19,0,0.0,0.0,LOW RISK
+Delhi,P2M,Fuel,Kotak,55,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Utilities,ICICI,11,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Transport,Yes Bank,113,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Entertainment,Kotak,8,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Other,Kotak,9,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Other,Kotak,87,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Fuel,HDFC,57,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Education,Axis,6,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Transport,Kotak,29,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Entertainment,Yes Bank,60,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Entertainment,Axis,15,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Education,IndusInd,46,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Shopping,Yes Bank,18,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Education,Kotak,19,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Grocery,Axis,60,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Grocery,HDFC,43,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Food,Axis,149,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Fuel,IndusInd,81,0,0.0,0.0,LOW RISK
+Delhi,P2M,Education,ICICI,31,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Education,PNB,2,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Other,SBI,25,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Transport,IndusInd,121,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Grocery,ICICI,91,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Utilities,Yes Bank,82,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Entertainment,Axis,26,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Education,Yes Bank,22,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Utilities,Axis,41,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Fuel,Kotak,83,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Transport,PNB,18,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Shopping,HDFC,17,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Education,IndusInd,9,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Education,Yes Bank,6,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Shopping,Yes Bank,170,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Education,Axis,25,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Grocery,IndusInd,339,0,0.0,0.0,LOW RISK
+Telangana,P2M,Entertainment,HDFC,82,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Entertainment,PNB,44,0,0.0,0.0,LOW RISK
+Telangana,P2P,Healthcare,IndusInd,70,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Education,PNB,3,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Shopping,Kotak,145,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Entertainment,SBI,23,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Utilities,PNB,30,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Other,HDFC,128,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Fuel,Axis,10,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Healthcare,Kotak,20,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Grocery,HDFC,214,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Healthcare,PNB,36,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Other,IndusInd,33,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Education,HDFC,14,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Transport,PNB,31,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Shopping,Yes Bank,59,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Education,IndusInd,7,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Transport,Kotak,53,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Utilities,SBI,73,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Education,IndusInd,18,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Grocery,ICICI,24,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Education,IndusInd,2,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Utilities,HDFC,13,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Shopping,ICICI,174,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Healthcare,Kotak,39,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Utilities,Axis,26,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Shopping,SBI,252,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Food,ICICI,70,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Transport,SBI,184,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Transport,Axis,115,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Transport,HDFC,102,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Shopping,PNB,153,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Other,SBI,31,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Grocery,IndusInd,194,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Entertainment,Yes Bank,60,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Transport,Axis,41,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Healthcare,PNB,5,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Food,ICICI,114,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Healthcare,SBI,227,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Food,SBI,116,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Utilities,Kotak,37,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Healthcare,SBI,19,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Food,Kotak,16,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Transport,HDFC,97,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Shopping,HDFC,11,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Food,Yes Bank,41,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Transport,SBI,67,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Education,ICICI,9,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Utilities,Kotak,22,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Grocery,Kotak,27,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Fuel,PNB,70,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Other,HDFC,55,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Healthcare,IndusInd,53,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Education,IndusInd,15,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Utilities,Kotak,14,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Food,PNB,118,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Healthcare,Axis,11,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Shopping,ICICI,173,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Food,HDFC,34,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Entertainment,PNB,20,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Shopping,Axis,38,0,0.0,0.0,LOW RISK
+Delhi,P2M,Fuel,ICICI,99,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Grocery,Yes Bank,180,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Education,HDFC,11,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Shopping,SBI,282,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Entertainment,IndusInd,68,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Fuel,IndusInd,15,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Entertainment,HDFC,111,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Food,ICICI,113,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Education,IndusInd,12,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Transport,Axis,30,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Education,Axis,2,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Education,PNB,39,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Transport,SBI,50,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Grocery,ICICI,31,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Shopping,IndusInd,12,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Entertainment,HDFC,99,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Utilities,HDFC,39,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Healthcare,Axis,12,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Entertainment,Axis,59,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Food,SBI,47,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Fuel,Yes Bank,13,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Utilities,Yes Bank,83,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Healthcare,IndusInd,2,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Healthcare,Axis,54,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Other,Yes Bank,30,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Utilities,PNB,19,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Transport,Yes Bank,13,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Shopping,Kotak,94,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Fuel,HDFC,120,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Shopping,ICICI,136,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Other,HDFC,151,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Utilities,IndusInd,70,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Shopping,Kotak,11,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Healthcare,Yes Bank,29,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Transport,Yes Bank,121,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Other,HDFC,13,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Other,PNB,96,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Utilities,Kotak,38,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Education,Axis,6,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Entertainment,HDFC,8,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Utilities,HDFC,72,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Shopping,IndusInd,20,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Grocery,SBI,66,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Fuel,PNB,127,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Entertainment,SBI,173,0,0.0,0.0,LOW RISK
+Telangana,P2M,Fuel,Kotak,78,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Fuel,HDFC,106,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Utilities,HDFC,9,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Other,Kotak,13,0,0.0,0.0,LOW RISK
+Delhi,P2P,Other,SBI,290,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Education,Kotak,23,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Entertainment,ICICI,12,0,0.0,0.0,LOW RISK
+Delhi,P2P,Education,ICICI,44,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Shopping,Kotak,111,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Fuel,IndusInd,45,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Entertainment,Axis,48,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Transport,IndusInd,10,0,0.0,0.0,LOW RISK
+Delhi,P2M,Education,Kotak,17,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Utilities,SBI,26,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Other,PNB,11,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Transport,PNB,9,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Fuel,SBI,96,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Utilities,IndusInd,109,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Grocery,Axis,147,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Education,HDFC,17,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Grocery,Yes Bank,338,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Shopping,Axis,34,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Healthcare,IndusInd,84,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Food,HDFC,75,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Food,Yes Bank,132,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Utilities,SBI,366,0,0.0,0.0,LOW RISK
+Telangana,P2P,Transport,PNB,73,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Grocery,Kotak,111,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Shopping,Yes Bank,12,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Fuel,IndusInd,75,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Other,HDFC,130,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Shopping,PNB,79,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Other,PNB,52,0,0.0,0.0,LOW RISK
+Delhi,P2M,Entertainment,Kotak,51,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Utilities,Axis,55,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Grocery,IndusInd,9,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Entertainment,Kotak,97,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Transport,IndusInd,27,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Shopping,PNB,51,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Education,HDFC,20,0,0.0,0.0,LOW RISK
+Delhi,P2P,Transport,Yes Bank,111,0,0.0,0.0,LOW RISK
+Delhi,P2M,Healthcare,Kotak,29,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Healthcare,PNB,12,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Food,PNB,23,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Other,Yes Bank,93,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Other,Axis,151,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Utilities,HDFC,70,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Transport,PNB,18,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Utilities,PNB,16,0,0.0,0.0,LOW RISK
+Telangana,P2M,Shopping,Axis,98,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Utilities,SBI,248,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Entertainment,SBI,181,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Food,Kotak,20,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Education,IndusInd,8,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Food,HDFC,39,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Transport,PNB,40,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Entertainment,IndusInd,15,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Education,Yes Bank,35,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Grocery,HDFC,274,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Other,Axis,40,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Healthcare,IndusInd,9,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Other,Yes Bank,34,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Utilities,Yes Bank,19,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Healthcare,ICICI,86,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Education,SBI,14,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Utilities,Kotak,71,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Utilities,Yes Bank,15,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Shopping,ICICI,234,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Fuel,SBI,234,0,0.0,0.0,LOW RISK
+Delhi,P2M,Other,ICICI,93,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Education,HDFC,4,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Fuel,HDFC,12,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Utilities,ICICI,9,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Fuel,HDFC,109,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Education,Kotak,13,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Utilities,Yes Bank,167,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Other,Yes Bank,4,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Other,Axis,137,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Other,Yes Bank,87,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Healthcare,IndusInd,40,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Other,HDFC,12,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Grocery,Kotak,123,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Healthcare,Kotak,32,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Education,Yes Bank,1,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Other,Yes Bank,41,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Food,IndusInd,78,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Entertainment,HDFC,36,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Transport,Yes Bank,5,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Fuel,ICICI,21,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Food,HDFC,54,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Healthcare,ICICI,31,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Entertainment,SBI,210,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Fuel,HDFC,188,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Grocery,Axis,27,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Utilities,PNB,154,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Education,IndusInd,1,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Education,HDFC,40,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Fuel,Axis,117,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Transport,SBI,24,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Food,IndusInd,46,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Transport,HDFC,19,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Shopping,Axis,49,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Grocery,ICICI,18,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Food,Axis,108,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Other,Axis,87,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Shopping,Kotak,5,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Shopping,Kotak,10,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Fuel,SBI,335,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Food,SBI,159,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Food,IndusInd,108,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Other,SBI,209,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Education,Yes Bank,35,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Transport,PNB,15,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Grocery,Yes Bank,78,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Other,Yes Bank,128,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Food,HDFC,185,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Transport,SBI,197,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Grocery,ICICI,98,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Other,SBI,73,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Healthcare,Kotak,34,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Transport,Axis,55,0,0.0,0.0,LOW RISK
+Telangana,P2P,Education,Kotak,24,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Fuel,Kotak,5,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Education,ICICI,47,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Grocery,ICICI,204,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Other,SBI,120,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Other,PNB,9,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Transport,IndusInd,20,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Shopping,HDFC,95,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Fuel,PNB,9,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Other,IndusInd,155,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Other,SBI,84,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Grocery,SBI,66,0,0.0,0.0,LOW RISK
+Delhi,P2M,Healthcare,SBI,113,0,0.0,0.0,LOW RISK
+Delhi,P2M,Utilities,Axis,81,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Utilities,Kotak,84,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Healthcare,PNB,12,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Entertainment,Yes Bank,20,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Education,Yes Bank,32,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Food,Axis,207,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Transport,Yes Bank,58,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Education,Axis,8,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Food,PNB,25,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Fuel,Axis,26,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Fuel,Axis,141,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Utilities,Yes Bank,5,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Shopping,Kotak,55,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Education,HDFC,59,0,0.0,0.0,LOW RISK
+Delhi,P2M,Utilities,Yes Bank,75,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Entertainment,HDFC,38,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Education,Yes Bank,6,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Other,ICICI,93,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Fuel,Yes Bank,31,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Utilities,Yes Bank,12,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Grocery,Axis,171,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Utilities,Kotak,20,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Utilities,SBI,112,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Entertainment,Kotak,87,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Utilities,HDFC,46,0,0.0,0.0,LOW RISK
+Telangana,P2M,Food,ICICI,153,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Utilities,IndusInd,12,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Fuel,IndusInd,11,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Entertainment,Yes Bank,114,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Education,Kotak,3,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Grocery,Yes Bank,90,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Healthcare,Axis,93,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Transport,PNB,68,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Grocery,Yes Bank,53,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Utilities,SBI,23,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Fuel,SBI,204,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Food,Yes Bank,55,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Healthcare,Kotak,8,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Food,HDFC,80,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Shopping,Axis,142,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Education,Kotak,22,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Food,HDFC,26,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Education,SBI,62,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Transport,Axis,4,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Grocery,PNB,272,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Education,SBI,67,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Entertainment,Yes Bank,63,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Utilities,Yes Bank,27,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Food,Kotak,103,0,0.0,0.0,LOW RISK
+Telangana,P2M,Other,Kotak,73,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Fuel,IndusInd,10,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Food,IndusInd,197,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Fuel,HDFC,136,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Transport,IndusInd,7,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Fuel,IndusInd,8,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Food,IndusInd,27,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Other,PNB,13,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Entertainment,PNB,8,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Healthcare,Kotak,40,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Education,Axis,25,0,0.0,0.0,LOW RISK
+Delhi,P2M,Food,PNB,138,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Shopping,Yes Bank,125,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Food,SBI,284,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Education,IndusInd,18,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Utilities,HDFC,111,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Other,Kotak,11,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Healthcare,Kotak,6,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Entertainment,Yes Bank,26,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Food,Yes Bank,157,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Utilities,Yes Bank,68,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Shopping,HDFC,59,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Utilities,IndusInd,10,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Education,Kotak,20,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Grocery,IndusInd,154,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Other,Axis,129,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Healthcare,HDFC,78,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Healthcare,Kotak,28,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Fuel,IndusInd,29,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Other,ICICI,18,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Education,Yes Bank,32,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Other,Kotak,74,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Entertainment,HDFC,145,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Shopping,Yes Bank,93,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Utilities,Kotak,104,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Education,Kotak,37,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Education,HDFC,45,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Entertainment,Kotak,47,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Other,Kotak,71,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Food,Axis,15,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Entertainment,Yes Bank,11,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Entertainment,HDFC,48,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Education,HDFC,68,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Entertainment,Kotak,6,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Entertainment,HDFC,53,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Transport,Axis,93,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Other,Axis,7,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Utilities,Yes Bank,115,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Other,Yes Bank,11,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Food,SBI,37,0,0.0,0.0,LOW RISK
+Telangana,P2P,Fuel,SBI,230,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Healthcare,HDFC,8,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Other,ICICI,61,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Shopping,IndusInd,29,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Utilities,Yes Bank,79,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Entertainment,Yes Bank,7,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Other,ICICI,48,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Other,Yes Bank,132,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Utilities,IndusInd,83,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Entertainment,ICICI,44,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Food,IndusInd,21,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Utilities,IndusInd,23,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Other,Kotak,20,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Grocery,Axis,189,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Food,IndusInd,55,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Healthcare,Axis,47,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Shopping,PNB,47,0,0.0,0.0,LOW RISK
+Telangana,P2P,Grocery,Yes Bank,212,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Other,PNB,73,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Other,IndusInd,80,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Shopping,IndusInd,12,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Grocery,Yes Bank,70,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Fuel,PNB,24,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Food,SBI,78,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Shopping,IndusInd,45,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Other,Kotak,6,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Education,ICICI,20,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Healthcare,IndusInd,44,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Grocery,HDFC,84,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Other,SBI,31,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Education,Yes Bank,14,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Utilities,Axis,29,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Food,IndusInd,18,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Education,HDFC,41,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Shopping,Kotak,7,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Fuel,SBI,73,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Food,HDFC,18,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Shopping,Axis,126,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Other,PNB,36,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Grocery,PNB,175,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Healthcare,Axis,9,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Entertainment,ICICI,37,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Utilities,HDFC,14,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Education,SBI,22,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Entertainment,PNB,54,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Healthcare,Axis,10,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Other,PNB,7,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Other,HDFC,96,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Entertainment,Axis,32,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Food,HDFC,174,0,0.0,0.0,LOW RISK
+Telangana,P2M,Shopping,PNB,102,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Education,ICICI,54,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Education,PNB,12,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Healthcare,Yes Bank,12,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Grocery,Yes Bank,77,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Education,HDFC,40,0,0.0,0.0,LOW RISK
+Delhi,P2M,Education,IndusInd,29,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Food,ICICI,100,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Utilities,Axis,13,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Entertainment,SBI,34,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Other,Axis,11,0,0.0,0.0,LOW RISK
+Telangana,P2M,Grocery,PNB,148,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Entertainment,ICICI,78,0,0.0,0.0,LOW RISK
+Telangana,P2P,Shopping,HDFC,179,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Grocery,ICICI,221,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Transport,Kotak,53,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Entertainment,Kotak,21,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Healthcare,PNB,63,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Food,PNB,48,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Utilities,HDFC,98,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Healthcare,SBI,155,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Education,Kotak,10,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Other,ICICI,112,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Food,Kotak,60,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Entertainment,SBI,129,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Education,Yes Bank,9,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Education,HDFC,4,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Utilities,SBI,68,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Food,PNB,14,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Education,Kotak,26,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Food,ICICI,15,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Transport,PNB,28,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Education,IndusInd,34,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Education,Axis,8,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Entertainment,ICICI,11,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Fuel,ICICI,53,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Fuel,IndusInd,27,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Shopping,PNB,126,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Entertainment,IndusInd,18,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Healthcare,Kotak,51,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Grocery,Kotak,18,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Transport,ICICI,10,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Transport,IndusInd,79,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Fuel,Kotak,10,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Entertainment,HDFC,112,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Utilities,HDFC,72,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Other,Yes Bank,67,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Transport,PNB,70,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Entertainment,PNB,74,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Entertainment,HDFC,89,0,0.0,0.0,LOW RISK
+Delhi,P2M,Utilities,SBI,189,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Transport,Axis,82,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Grocery,PNB,68,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Education,Kotak,5,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Entertainment,Yes Bank,34,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Healthcare,SBI,49,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Other,ICICI,110,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Transport,ICICI,26,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Grocery,IndusInd,279,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Healthcare,HDFC,56,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Grocery,HDFC,33,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Utilities,SBI,87,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Entertainment,Axis,78,0,0.0,0.0,LOW RISK
+Telangana,P2P,Grocery,Axis,202,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Transport,SBI,33,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Entertainment,Kotak,34,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Transport,Kotak,110,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Shopping,ICICI,11,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Utilities,Kotak,7,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Entertainment,ICICI,23,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Fuel,Yes Bank,91,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Entertainment,IndusInd,34,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Other,SBI,259,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Entertainment,SBI,127,0,0.0,0.0,LOW RISK
+Delhi,P2P,Education,PNB,31,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Healthcare,SBI,27,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Healthcare,Yes Bank,63,0,0.0,0.0,LOW RISK
+Delhi,P2M,Entertainment,IndusInd,53,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Utilities,SBI,168,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Other,Kotak,7,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Entertainment,HDFC,103,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Education,IndusInd,17,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Entertainment,PNB,26,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Entertainment,ICICI,105,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Food,Yes Bank,15,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Grocery,Axis,15,0,0.0,0.0,LOW RISK
+Delhi,P2P,Grocery,Axis,193,0,0.0,0.0,LOW RISK
+Telangana,P2M,Grocery,Kotak,117,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Shopping,IndusInd,14,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Shopping,PNB,21,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Other,HDFC,40,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Healthcare,Yes Bank,8,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Shopping,SBI,28,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Healthcare,Axis,18,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Shopping,Axis,47,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Utilities,Kotak,53,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Shopping,Axis,9,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Healthcare,Kotak,4,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Entertainment,PNB,14,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Shopping,IndusInd,120,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Food,Yes Bank,29,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Utilities,Axis,85,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Healthcare,Yes Bank,8,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Transport,Yes Bank,10,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Food,IndusInd,35,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Transport,ICICI,60,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Shopping,Yes Bank,115,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Food,Axis,94,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Grocery,IndusInd,213,0,0.0,0.0,LOW RISK
+Delhi,P2M,Shopping,SBI,250,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Entertainment,HDFC,12,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Shopping,SBI,126,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Other,Axis,7,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Other,SBI,92,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Entertainment,PNB,53,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Healthcare,IndusInd,37,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Transport,ICICI,11,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Utilities,PNB,27,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Grocery,ICICI,75,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Healthcare,Kotak,60,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Other,ICICI,96,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Grocery,SBI,52,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Education,ICICI,21,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Food,PNB,66,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Utilities,Axis,145,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Utilities,Kotak,100,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Grocery,PNB,63,0,0.0,0.0,LOW RISK
+Telangana,P2M,Healthcare,Axis,50,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Fuel,Axis,96,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Healthcare,ICICI,37,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Fuel,PNB,105,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Other,Axis,26,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Utilities,SBI,22,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Education,ICICI,12,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Food,PNB,13,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Other,Yes Bank,9,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Entertainment,SBI,259,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Utilities,Axis,34,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Fuel,Axis,9,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Education,IndusInd,23,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Grocery,Kotak,47,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Transport,Axis,10,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Transport,HDFC,157,0,0.0,0.0,LOW RISK
+Delhi,P2P,Transport,Kotak,69,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Food,ICICI,17,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Entertainment,SBI,57,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Education,Axis,10,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Transport,HDFC,7,0,0.0,0.0,LOW RISK
+Telangana,P2M,Utilities,SBI,180,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Entertainment,Yes Bank,71,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Entertainment,PNB,28,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Utilities,ICICI,82,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Grocery,PNB,218,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Fuel,ICICI,166,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Healthcare,Yes Bank,10,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Healthcare,HDFC,15,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Shopping,Yes Bank,109,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Transport,Yes Bank,56,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Healthcare,IndusInd,7,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Fuel,ICICI,168,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Transport,Yes Bank,124,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Other,IndusInd,121,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Transport,Axis,25,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Utilities,SBI,158,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Transport,Kotak,46,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Fuel,Axis,15,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Shopping,HDFC,208,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Grocery,ICICI,35,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Shopping,SBI,115,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Transport,ICICI,29,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Entertainment,SBI,18,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Transport,ICICI,101,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Transport,HDFC,45,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Grocery,PNB,23,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Shopping,ICICI,16,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Entertainment,IndusInd,21,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Entertainment,Axis,46,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Grocery,Yes Bank,97,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Shopping,HDFC,46,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Healthcare,ICICI,33,0,0.0,0.0,LOW RISK
+Delhi,P2M,Other,Yes Bank,95,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Fuel,IndusInd,79,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Education,IndusInd,28,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Education,ICICI,36,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Shopping,HDFC,30,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Transport,HDFC,97,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Education,HDFC,32,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Grocery,Kotak,51,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Food,Axis,89,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Transport,ICICI,35,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Food,HDFC,91,0,0.0,0.0,LOW RISK
+Telangana,P2P,Fuel,Axis,96,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Food,PNB,103,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Utilities,Yes Bank,28,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Grocery,HDFC,264,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Entertainment,Kotak,8,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Fuel,IndusInd,36,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Shopping,Kotak,76,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Education,SBI,28,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Fuel,PNB,52,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Food,HDFC,307,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Fuel,Yes Bank,12,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Shopping,Axis,55,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Fuel,Axis,133,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Grocery,PNB,18,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Other,SBI,29,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Entertainment,Kotak,8,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Food,SBI,46,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Utilities,SBI,27,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Education,ICICI,54,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Shopping,ICICI,16,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Utilities,SBI,207,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Education,PNB,3,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Transport,HDFC,91,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Food,PNB,14,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Utilities,SBI,22,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Healthcare,PNB,28,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Utilities,HDFC,142,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Other,HDFC,127,0,0.0,0.0,LOW RISK
+Telangana,P2M,Other,HDFC,126,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Education,Kotak,29,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Fuel,Yes Bank,105,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Other,PNB,42,0,0.0,0.0,LOW RISK
+Telangana,P2M,Food,SBI,249,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Other,HDFC,14,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Food,Axis,140,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Transport,SBI,94,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Transport,HDFC,77,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Utilities,ICICI,102,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Other,IndusInd,13,0,0.0,0.0,LOW RISK
+Delhi,P2M,Fuel,PNB,79,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Entertainment,Yes Bank,13,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Entertainment,ICICI,14,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Grocery,HDFC,84,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Healthcare,HDFC,41,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Fuel,Kotak,72,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Transport,PNB,8,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Food,Axis,11,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Food,Kotak,51,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Entertainment,Kotak,13,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Other,Kotak,58,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Shopping,Yes Bank,13,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Fuel,Yes Bank,11,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Shopping,Axis,22,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Grocery,IndusInd,69,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Education,HDFC,11,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Other,Kotak,36,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Other,Yes Bank,112,0,0.0,0.0,LOW RISK
+Telangana,P2P,Utilities,Yes Bank,75,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Healthcare,IndusInd,26,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Utilities,Yes Bank,28,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Grocery,Kotak,147,0,0.0,0.0,LOW RISK
+Delhi,P2M,Transport,Kotak,57,0,0.0,0.0,LOW RISK
+Telangana,P2P,Shopping,Kotak,95,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Fuel,IndusInd,130,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Transport,SBI,95,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Other,PNB,25,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Education,SBI,81,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Entertainment,PNB,72,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Other,SBI,33,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Healthcare,IndusInd,63,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Transport,IndusInd,23,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Education,Yes Bank,8,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Education,ICICI,42,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Other,PNB,61,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Transport,Axis,62,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Food,SBI,59,0,0.0,0.0,LOW RISK
+Delhi,P2P,Entertainment,SBI,250,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Transport,SBI,72,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Transport,ICICI,10,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Fuel,Kotak,5,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Food,SBI,256,0,0.0,0.0,LOW RISK
+Delhi,P2M,Healthcare,IndusInd,34,0,0.0,0.0,LOW RISK
+Telangana,P2P,Fuel,Kotak,71,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Entertainment,Axis,13,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Entertainment,SBI,264,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Shopping,Kotak,80,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Utilities,SBI,44,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Shopping,PNB,40,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Entertainment,HDFC,18,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Healthcare,Axis,60,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Education,Axis,10,0,0.0,0.0,LOW RISK
+Telangana,P2P,Education,IndusInd,39,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Healthcare,PNB,44,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Shopping,SBI,96,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Education,SBI,85,0,0.0,0.0,LOW RISK
+Delhi,P2M,Utilities,Kotak,64,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Healthcare,SBI,98,0,0.0,0.0,LOW RISK
+Telangana,P2M,Healthcare,ICICI,58,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Transport,SBI,174,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Fuel,PNB,29,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Education,Kotak,24,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Education,ICICI,11,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Entertainment,Kotak,20,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Fuel,PNB,9,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Grocery,Yes Bank,175,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Fuel,Kotak,23,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Grocery,IndusInd,33,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Transport,Kotak,72,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Utilities,Axis,11,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Fuel,Yes Bank,46,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Utilities,ICICI,45,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Fuel,HDFC,45,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Grocery,IndusInd,147,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Healthcare,SBI,122,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Food,Kotak,73,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Education,Axis,6,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Utilities,Axis,26,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Entertainment,Yes Bank,5,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Healthcare,Yes Bank,40,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Education,PNB,8,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Entertainment,IndusInd,84,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Fuel,PNB,13,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Grocery,ICICI,117,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Transport,PNB,37,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Healthcare,HDFC,8,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Entertainment,HDFC,87,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Entertainment,SBI,268,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Food,Kotak,36,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Utilities,ICICI,43,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Education,Kotak,17,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Education,HDFC,47,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Utilities,PNB,5,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Utilities,HDFC,150,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Education,ICICI,32,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Healthcare,PNB,13,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Shopping,Axis,18,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Utilities,PNB,33,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Fuel,ICICI,103,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Transport,PNB,103,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Fuel,IndusInd,112,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Fuel,ICICI,14,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Healthcare,IndusInd,64,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Other,Kotak,97,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Food,Kotak,94,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Education,IndusInd,3,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Fuel,Kotak,68,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Shopping,HDFC,47,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Shopping,ICICI,147,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Other,PNB,59,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Fuel,Axis,91,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Healthcare,PNB,12,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Education,ICICI,3,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Other,HDFC,61,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Shopping,Yes Bank,28,0,0.0,0.0,LOW RISK
+Telangana,P2P,Education,HDFC,49,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Transport,IndusInd,89,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Entertainment,Yes Bank,81,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Utilities,PNB,90,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Entertainment,HDFC,12,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Transport,Kotak,60,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Transport,IndusInd,99,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Utilities,ICICI,62,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Utilities,Kotak,14,0,0.0,0.0,LOW RISK
+Telangana,P2P,Entertainment,ICICI,83,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Fuel,HDFC,11,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Healthcare,ICICI,8,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Education,Yes Bank,26,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Fuel,PNB,10,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Healthcare,SBI,119,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Entertainment,IndusInd,30,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Fuel,IndusInd,17,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Healthcare,HDFC,23,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Education,PNB,36,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Food,IndusInd,143,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Transport,Axis,110,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Shopping,Kotak,51,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Fuel,ICICI,137,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Shopping,PNB,10,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Education,IndusInd,10,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Utilities,IndusInd,6,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Transport,Axis,95,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Entertainment,ICICI,108,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Entertainment,PNB,9,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Fuel,Axis,12,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Other,Yes Bank,159,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Transport,ICICI,76,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Other,SBI,70,0,0.0,0.0,LOW RISK
+Telangana,P2M,Education,IndusInd,32,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Education,IndusInd,2,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Shopping,HDFC,25,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Education,IndusInd,2,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Other,IndusInd,61,0,0.0,0.0,LOW RISK
+Delhi,P2P,Other,Axis,109,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Utilities,ICICI,172,0,0.0,0.0,LOW RISK
+Telangana,P2P,Entertainment,SBI,213,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Education,IndusInd,5,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Fuel,IndusInd,10,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Fuel,HDFC,19,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Food,Kotak,40,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Shopping,PNB,102,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Utilities,IndusInd,15,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Shopping,Axis,16,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Fuel,Yes Bank,34,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Utilities,PNB,22,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Shopping,Kotak,66,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Healthcare,HDFC,11,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Transport,HDFC,12,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Education,HDFC,64,0,0.0,0.0,LOW RISK
+Telangana,P2P,Utilities,IndusInd,81,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Transport,Kotak,18,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Healthcare,Yes Bank,18,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Food,Yes Bank,109,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Fuel,IndusInd,202,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Grocery,Yes Bank,20,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Other,PNB,75,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Transport,PNB,57,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Grocery,ICICI,55,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Entertainment,IndusInd,6,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Healthcare,ICICI,43,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Utilities,HDFC,17,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Fuel,IndusInd,134,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Utilities,Axis,32,0,0.0,0.0,LOW RISK
+Telangana,P2P,Entertainment,Kotak,58,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Education,ICICI,31,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Transport,ICICI,12,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Fuel,ICICI,36,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Fuel,IndusInd,24,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Food,IndusInd,78,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Grocery,SBI,644,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Education,ICICI,29,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Utilities,ICICI,9,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Food,Kotak,40,0,0.0,0.0,LOW RISK
+Delhi,P2P,Fuel,SBI,298,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Grocery,HDFC,146,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Other,IndusInd,10,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Education,PNB,13,0,0.0,0.0,LOW RISK
+Telangana,P2M,Education,PNB,26,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Food,IndusInd,194,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Utilities,SBI,115,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Utilities,Kotak,64,0,0.0,0.0,LOW RISK
+Telangana,P2P,Entertainment,PNB,85,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Entertainment,ICICI,73,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Entertainment,Axis,13,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Education,Kotak,2,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Entertainment,Kotak,7,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Fuel,IndusInd,39,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Fuel,Yes Bank,80,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Utilities,IndusInd,29,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Healthcare,Kotak,15,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Healthcare,PNB,54,0,0.0,0.0,LOW RISK
+Telangana,P2M,Shopping,IndusInd,89,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Grocery,IndusInd,63,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Shopping,PNB,22,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Healthcare,PNB,5,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Other,IndusInd,96,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Fuel,Axis,10,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Utilities,Yes Bank,42,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Entertainment,Yes Bank,87,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Food,Axis,140,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Healthcare,IndusInd,37,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Entertainment,IndusInd,11,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Other,PNB,12,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Transport,SBI,93,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Healthcare,ICICI,9,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Healthcare,Yes Bank,29,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Healthcare,Yes Bank,7,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Healthcare,SBI,42,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Entertainment,ICICI,87,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Healthcare,PNB,9,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Transport,Axis,14,0,0.0,0.0,LOW RISK
+Delhi,P2P,Utilities,Yes Bank,124,0,0.0,0.0,LOW RISK
+Telangana,P2P,Transport,HDFC,126,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Utilities,ICICI,149,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Shopping,ICICI,18,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Healthcare,Axis,29,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Education,IndusInd,7,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Other,SBI,119,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Food,HDFC,302,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Healthcare,Axis,30,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Food,PNB,181,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Entertainment,Kotak,68,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Food,HDFC,19,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Food,ICICI,34,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Utilities,Yes Bank,37,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Transport,IndusInd,134,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Shopping,IndusInd,32,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Food,ICICI,119,0,0.0,0.0,LOW RISK
+Telangana,P2M,Healthcare,Yes Bank,35,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Food,Kotak,15,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Transport,Yes Bank,7,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Other,Kotak,34,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Food,PNB,22,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Other,Yes Bank,71,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Grocery,IndusInd,173,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Food,IndusInd,18,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Education,IndusInd,7,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Other,Axis,9,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Healthcare,Axis,9,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Entertainment,IndusInd,14,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Healthcare,Axis,76,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Entertainment,Axis,6,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Transport,Axis,8,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Other,IndusInd,162,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Fuel,Axis,75,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Shopping,ICICI,114,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Fuel,Kotak,120,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Grocery,Kotak,52,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Grocery,Axis,211,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Food,Yes Bank,179,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Healthcare,PNB,32,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Education,ICICI,6,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Grocery,PNB,92,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Other,Yes Bank,20,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Grocery,Yes Bank,135,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Food,Yes Bank,16,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Healthcare,PNB,19,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Transport,Kotak,41,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Grocery,Kotak,208,0,0.0,0.0,LOW RISK
+Delhi,P2M,Utilities,HDFC,126,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Transport,HDFC,51,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Food,Axis,264,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Other,HDFC,14,0,0.0,0.0,LOW RISK
+Telangana,P2M,Transport,HDFC,100,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Grocery,Axis,270,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Healthcare,ICICI,11,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Food,Axis,16,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Other,Axis,32,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Shopping,IndusInd,132,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Grocery,IndusInd,27,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Fuel,SBI,279,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Utilities,SBI,157,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Grocery,Yes Bank,24,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Shopping,ICICI,95,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Transport,Kotak,49,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Shopping,Axis,32,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Healthcare,SBI,146,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Entertainment,Axis,25,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Entertainment,PNB,11,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Shopping,Yes Bank,40,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Fuel,ICICI,47,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Grocery,PNB,60,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Healthcare,SBI,86,0,0.0,0.0,LOW RISK
+Delhi,P2M,Shopping,Axis,107,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Education,PNB,9,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Shopping,HDFC,234,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Shopping,HDFC,68,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Entertainment,Yes Bank,8,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Entertainment,HDFC,157,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Other,Axis,32,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Fuel,PNB,32,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Other,SBI,38,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Grocery,Axis,29,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Food,Axis,65,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Utilities,Yes Bank,69,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Food,SBI,41,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Transport,Axis,78,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Food,PNB,18,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Healthcare,Axis,31,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Healthcare,SBI,158,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Food,Axis,208,0,0.0,0.0,LOW RISK
+Telangana,P2M,Shopping,Kotak,76,0,0.0,0.0,LOW RISK
+Telangana,P2M,Healthcare,PNB,38,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Other,Kotak,12,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Entertainment,Yes Bank,98,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Shopping,Axis,19,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Healthcare,IndusInd,23,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Grocery,Yes Bank,37,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Entertainment,IndusInd,62,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Healthcare,IndusInd,8,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Education,IndusInd,17,0,0.0,0.0,LOW RISK
+Delhi,P2P,Food,Kotak,150,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Fuel,Yes Bank,78,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Grocery,HDFC,103,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Utilities,Axis,4,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Grocery,IndusInd,30,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Fuel,HDFC,51,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Utilities,ICICI,16,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Other,Axis,86,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Grocery,Yes Bank,283,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Shopping,IndusInd,100,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Education,Axis,8,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Food,ICICI,167,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Food,ICICI,208,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Entertainment,Yes Bank,26,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Other,HDFC,138,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Fuel,HDFC,39,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Education,Kotak,16,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Grocery,IndusInd,240,0,0.0,0.0,LOW RISK
+Delhi,P2P,Shopping,IndusInd,135,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Transport,PNB,28,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Other,ICICI,20,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Healthcare,Kotak,6,0,0.0,0.0,LOW RISK
+Delhi,P2P,Shopping,PNB,152,0,0.0,0.0,LOW RISK
+Telangana,P2P,Other,PNB,117,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Healthcare,IndusInd,4,0,0.0,0.0,LOW RISK
+Delhi,P2P,Food,PNB,149,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Transport,Axis,22,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Other,Axis,92,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Food,PNB,112,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Entertainment,Axis,80,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Utilities,Axis,112,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Fuel,Kotak,24,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Food,ICICI,57,0,0.0,0.0,LOW RISK
+Delhi,P2P,Healthcare,PNB,63,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Other,PNB,119,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Shopping,IndusInd,11,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Shopping,Kotak,47,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Other,IndusInd,128,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Education,Axis,27,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Utilities,Yes Bank,52,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Food,Kotak,12,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Other,IndusInd,10,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Entertainment,IndusInd,43,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Entertainment,Kotak,63,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Utilities,Axis,19,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Other,ICICI,145,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Utilities,ICICI,9,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Food,Axis,185,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Grocery,IndusInd,74,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Fuel,SBI,68,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Transport,ICICI,24,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Food,PNB,41,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Transport,Kotak,54,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Utilities,IndusInd,83,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Healthcare,Axis,6,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Healthcare,ICICI,18,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Education,ICICI,4,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Other,Yes Bank,9,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Other,HDFC,250,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Entertainment,Kotak,74,0,0.0,0.0,LOW RISK
+Delhi,P2P,Transport,IndusInd,95,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Utilities,IndusInd,18,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Utilities,IndusInd,74,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Other,Kotak,49,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Shopping,SBI,129,0,0.0,0.0,LOW RISK
+Delhi,P2M,Transport,Axis,84,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Entertainment,HDFC,72,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Utilities,Axis,85,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Other,ICICI,17,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Education,PNB,39,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Grocery,Yes Bank,134,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Fuel,ICICI,125,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Other,IndusInd,13,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Other,Kotak,8,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Grocery,Yes Bank,18,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Food,SBI,427,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Entertainment,IndusInd,37,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Food,HDFC,156,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Transport,SBI,149,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Grocery,IndusInd,27,0,0.0,0.0,LOW RISK
+Telangana,P2M,Food,Kotak,85,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Food,SBI,39,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Education,ICICI,19,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Healthcare,PNB,43,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Other,Yes Bank,95,0,0.0,0.0,LOW RISK
+Delhi,P2M,Grocery,PNB,169,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Healthcare,HDFC,38,0,0.0,0.0,LOW RISK
+Delhi,P2M,Transport,Yes Bank,51,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Transport,IndusInd,16,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Transport,SBI,112,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Fuel,PNB,44,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Entertainment,PNB,71,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Transport,PNB,28,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Fuel,IndusInd,64,0,0.0,0.0,LOW RISK
+Delhi,P2P,Utilities,ICICI,122,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Entertainment,SBI,34,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Grocery,IndusInd,85,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Entertainment,SBI,108,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Education,PNB,27,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Healthcare,Axis,65,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Entertainment,ICICI,158,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Shopping,PNB,8,0,0.0,0.0,LOW RISK
+Telangana,P2M,Fuel,IndusInd,95,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Shopping,HDFC,90,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Fuel,SBI,75,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Fuel,Axis,16,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Fuel,PNB,8,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Transport,Yes Bank,102,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Fuel,Axis,33,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Food,Axis,27,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Transport,HDFC,55,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Food,ICICI,48,0,0.0,0.0,LOW RISK
+Delhi,P2P,Education,Yes Bank,29,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Transport,Axis,48,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Healthcare,Axis,45,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Shopping,Axis,15,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Transport,Yes Bank,28,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Other,IndusInd,34,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Transport,IndusInd,67,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Fuel,HDFC,61,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Fuel,ICICI,101,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Entertainment,SBI,21,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Education,SBI,49,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Shopping,ICICI,61,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Entertainment,HDFC,43,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Other,ICICI,32,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Other,PNB,14,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Fuel,PNB,41,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Fuel,SBI,30,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Food,PNB,108,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Fuel,HDFC,16,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Education,HDFC,14,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Food,Yes Bank,84,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Transport,Kotak,50,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Shopping,HDFC,146,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Healthcare,ICICI,64,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Healthcare,SBI,13,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Transport,Kotak,66,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Entertainment,ICICI,14,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Education,Kotak,1,0,0.0,0.0,LOW RISK
+Delhi,P2P,Fuel,Kotak,88,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Healthcare,ICICI,43,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Utilities,Yes Bank,29,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Education,ICICI,5,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Food,Yes Bank,156,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Shopping,Kotak,104,0,0.0,0.0,LOW RISK
+Telangana,P2P,Healthcare,ICICI,63,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Other,Axis,15,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Education,Yes Bank,3,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Utilities,Kotak,133,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Healthcare,Axis,1,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Utilities,Kotak,30,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Shopping,PNB,115,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Other,ICICI,44,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Utilities,IndusInd,68,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Transport,IndusInd,87,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Entertainment,SBI,86,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Other,SBI,19,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Entertainment,IndusInd,34,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Grocery,SBI,173,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Education,Yes Bank,14,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Transport,Kotak,20,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Transport,Yes Bank,19,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Fuel,ICICI,93,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Shopping,SBI,490,0,0.0,0.0,LOW RISK
+Delhi,P2P,Entertainment,Kotak,92,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Education,PNB,4,0,0.0,0.0,LOW RISK
+Delhi,P2M,Other,HDFC,141,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Entertainment,HDFC,12,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Education,Kotak,18,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Other,Kotak,36,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Utilities,ICICI,21,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Fuel,HDFC,128,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Food,ICICI,51,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Education,HDFC,5,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Fuel,Axis,170,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Utilities,Yes Bank,16,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Shopping,SBI,398,0,0.0,0.0,LOW RISK
+Telangana,P2P,Utilities,ICICI,111,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Transport,Kotak,31,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Other,IndusInd,12,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Transport,PNB,152,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Food,HDFC,34,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Other,IndusInd,80,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Healthcare,Yes Bank,13,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Utilities,ICICI,126,0,0.0,0.0,LOW RISK
+Telangana,P2P,Shopping,Yes Bank,134,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Healthcare,Kotak,16,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Shopping,Yes Bank,16,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Grocery,Kotak,112,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Other,ICICI,35,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Other,PNB,37,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Grocery,Kotak,157,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Other,SBI,249,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Other,Kotak,62,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Food,ICICI,35,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Entertainment,Kotak,9,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Transport,Kotak,5,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Food,SBI,173,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Food,ICICI,15,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Transport,HDFC,66,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Healthcare,Axis,20,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Grocery,SBI,668,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Utilities,PNB,85,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Other,HDFC,41,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Other,IndusInd,111,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Healthcare,IndusInd,56,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Healthcare,Kotak,28,0,0.0,0.0,LOW RISK
+Telangana,P2M,Utilities,ICICI,84,0,0.0,0.0,LOW RISK
+Delhi,P2P,Fuel,Axis,96,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Food,IndusInd,48,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Entertainment,Axis,10,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Utilities,IndusInd,7,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Fuel,SBI,294,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Transport,Kotak,76,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Transport,Kotak,9,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Food,HDFC,256,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Utilities,ICICI,20,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Entertainment,Axis,119,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Other,SBI,328,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Shopping,Yes Bank,16,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Other,ICICI,131,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Utilities,Kotak,5,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Utilities,Axis,74,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Shopping,PNB,41,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Food,Kotak,130,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Healthcare,Axis,7,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Transport,HDFC,186,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Entertainment,Axis,26,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Other,Axis,37,0,0.0,0.0,LOW RISK
+Delhi,P2M,Transport,SBI,167,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Shopping,PNB,34,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Grocery,Kotak,15,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Food,Yes Bank,60,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Fuel,ICICI,14,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Healthcare,ICICI,29,0,0.0,0.0,LOW RISK
+Delhi,P2M,Entertainment,ICICI,74,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Fuel,Yes Bank,5,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Healthcare,IndusInd,3,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Other,IndusInd,9,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Grocery,Yes Bank,26,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Grocery,IndusInd,21,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Food,Yes Bank,53,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Food,IndusInd,43,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Shopping,SBI,168,0,0.0,0.0,LOW RISK
+Telangana,P2M,Shopping,ICICI,127,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Utilities,PNB,117,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Transport,Axis,14,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Shopping,HDFC,75,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Other,ICICI,168,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Education,HDFC,30,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Shopping,Kotak,17,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Grocery,SBI,78,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Education,SBI,94,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Other,PNB,16,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Utilities,PNB,31,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Grocery,Kotak,93,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Transport,Kotak,92,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Healthcare,SBI,31,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Other,IndusInd,35,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Other,Axis,64,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Education,ICICI,24,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Education,Yes Bank,22,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Healthcare,Kotak,38,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Healthcare,ICICI,34,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Transport,PNB,7,0,0.0,0.0,LOW RISK
+Delhi,P2P,Fuel,PNB,105,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Healthcare,HDFC,16,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Food,HDFC,16,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Transport,IndusInd,103,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Food,Kotak,16,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Entertainment,PNB,22,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Education,Axis,31,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Food,Kotak,59,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Utilities,PNB,99,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Entertainment,ICICI,48,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Education,PNB,27,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Transport,Axis,67,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Entertainment,ICICI,34,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Transport,Axis,13,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Utilities,HDFC,173,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Food,Axis,51,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Fuel,Yes Bank,26,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Food,HDFC,196,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Healthcare,ICICI,12,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Transport,Axis,10,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Other,IndusInd,34,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Shopping,Kotak,15,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Utilities,HDFC,139,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Grocery,SBI,517,0,0.0,0.0,LOW RISK
+Delhi,P2M,Education,Yes Bank,25,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Utilities,ICICI,117,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Entertainment,PNB,24,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Transport,IndusInd,9,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Transport,IndusInd,6,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Education,Yes Bank,18,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Education,Axis,11,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Healthcare,ICICI,60,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Healthcare,SBI,98,0,0.0,0.0,LOW RISK
+Telangana,P2M,Utilities,Yes Bank,74,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Healthcare,PNB,67,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Education,Yes Bank,11,0,0.0,0.0,LOW RISK
+Delhi,P2M,Entertainment,PNB,85,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Fuel,Yes Bank,100,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Healthcare,Yes Bank,14,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Healthcare,Yes Bank,7,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Shopping,IndusInd,48,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Food,ICICI,66,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Shopping,SBI,44,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Grocery,PNB,29,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Healthcare,Yes Bank,7,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Entertainment,SBI,84,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Utilities,PNB,129,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Other,Yes Bank,39,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Other,Axis,76,0,0.0,0.0,LOW RISK
+Telangana,P2M,Other,PNB,66,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Entertainment,SBI,19,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Other,Axis,8,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Fuel,Kotak,61,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Entertainment,Yes Bank,28,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Utilities,ICICI,37,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Shopping,Axis,118,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Education,Yes Bank,46,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Grocery,Axis,200,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Food,SBI,323,0,0.0,0.0,LOW RISK
+Telangana,P2P,Healthcare,Yes Bank,50,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Entertainment,ICICI,66,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Education,PNB,37,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Fuel,HDFC,132,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Food,Yes Bank,21,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Healthcare,Axis,28,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Transport,PNB,29,0,0.0,0.0,LOW RISK
+Delhi,P2P,Shopping,Axis,126,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Grocery,PNB,55,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Grocery,Kotak,124,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Entertainment,HDFC,32,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Entertainment,IndusInd,39,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Shopping,IndusInd,41,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Transport,HDFC,38,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Education,Axis,29,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Utilities,PNB,93,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Education,Yes Bank,4,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Shopping,Yes Bank,44,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Utilities,Axis,51,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Other,Yes Bank,10,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Education,SBI,135,0,0.0,0.0,LOW RISK
+Telangana,P2M,Education,Axis,27,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Fuel,IndusInd,79,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Entertainment,IndusInd,11,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Shopping,Kotak,41,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Transport,Yes Bank,15,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Transport,PNB,9,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Transport,PNB,96,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Shopping,SBI,254,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Entertainment,ICICI,13,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Other,Yes Bank,108,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Fuel,HDFC,208,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Education,IndusInd,24,0,0.0,0.0,LOW RISK
+Telangana,P2P,Food,Axis,163,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Entertainment,PNB,112,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Healthcare,ICICI,95,0,0.0,0.0,LOW RISK
+Telangana,P2M,Transport,Axis,63,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Food,PNB,126,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Grocery,Kotak,184,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Entertainment,IndusInd,42,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Food,Yes Bank,13,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Other,HDFC,17,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Healthcare,PNB,7,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Utilities,Axis,115,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Education,Yes Bank,19,0,0.0,0.0,LOW RISK
+Telangana,P2M,Utilities,IndusInd,68,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Education,PNB,14,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Grocery,Yes Bank,77,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Education,Axis,15,0,0.0,0.0,LOW RISK
+Delhi,P2M,Healthcare,ICICI,57,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Utilities,Yes Bank,6,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Utilities,Kotak,72,0,0.0,0.0,LOW RISK
+Delhi,P2P,Transport,HDFC,108,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Other,HDFC,18,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Education,SBI,8,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Other,ICICI,141,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Fuel,IndusInd,80,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Grocery,SBI,848,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Transport,ICICI,41,0,0.0,0.0,LOW RISK
+Delhi,P2P,Utilities,PNB,94,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Healthcare,IndusInd,28,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Education,SBI,7,0,0.0,0.0,LOW RISK
+Telangana,P2M,Other,Yes Bank,86,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Utilities,Yes Bank,65,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Food,Yes Bank,126,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Healthcare,HDFC,90,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Shopping,HDFC,307,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Grocery,PNB,31,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Shopping,Yes Bank,49,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Utilities,HDFC,43,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Shopping,SBI,219,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Education,PNB,8,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Utilities,PNB,111,0,0.0,0.0,LOW RISK
+Telangana,P2P,Healthcare,Axis,48,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Fuel,ICICI,82,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Transport,HDFC,94,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Fuel,Axis,50,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Fuel,IndusInd,5,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Utilities,Kotak,34,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Education,Yes Bank,29,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Utilities,HDFC,145,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Fuel,PNB,60,0,0.0,0.0,LOW RISK
+Telangana,P2P,Food,Yes Bank,154,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Entertainment,Axis,10,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Fuel,Yes Bank,142,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Healthcare,PNB,47,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Utilities,ICICI,95,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Fuel,SBI,40,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Fuel,IndusInd,53,0,0.0,0.0,LOW RISK
+Delhi,P2P,Healthcare,IndusInd,54,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Education,PNB,4,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Transport,ICICI,19,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Entertainment,SBI,58,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Fuel,Kotak,13,0,0.0,0.0,LOW RISK
+Telangana,P2M,Entertainment,Yes Bank,55,0,0.0,0.0,LOW RISK
+Telangana,P2P,Food,IndusInd,148,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Entertainment,HDFC,152,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Fuel,Yes Bank,13,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Education,ICICI,28,0,0.0,0.0,LOW RISK
+Delhi,P2P,Education,HDFC,60,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Fuel,PNB,19,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Healthcare,ICICI,96,0,0.0,0.0,LOW RISK
+Telangana,P2M,Healthcare,IndusInd,34,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Other,ICICI,32,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Grocery,IndusInd,21,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Transport,ICICI,15,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Education,Kotak,35,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Shopping,IndusInd,75,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Entertainment,IndusInd,83,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Utilities,Yes Bank,116,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Entertainment,PNB,124,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Education,Kotak,22,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Fuel,Axis,20,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Grocery,Axis,69,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Grocery,Kotak,160,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Grocery,ICICI,337,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Fuel,Kotak,14,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Fuel,ICICI,67,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Utilities,Yes Bank,95,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Shopping,SBI,292,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Utilities,PNB,76,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Transport,ICICI,115,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Shopping,Kotak,29,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Shopping,ICICI,92,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Healthcare,PNB,5,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Grocery,Axis,197,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Fuel,SBI,33,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Education,Kotak,5,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Entertainment,Yes Bank,55,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Entertainment,ICICI,59,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Other,SBI,189,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Fuel,Yes Bank,63,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Shopping,HDFC,233,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Grocery,Kotak,149,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Shopping,Axis,49,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Transport,Yes Bank,21,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Education,SBI,30,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Other,IndusInd,93,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Education,IndusInd,23,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Food,PNB,142,0,0.0,0.0,LOW RISK
+Telangana,P2M,Education,ICICI,25,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Fuel,SBI,39,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Shopping,HDFC,155,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Grocery,HDFC,112,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Grocery,Axis,22,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Fuel,Kotak,22,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Food,Yes Bank,18,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Food,Axis,173,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Fuel,ICICI,39,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Healthcare,Kotak,29,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Fuel,HDFC,23,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Fuel,Kotak,38,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Shopping,SBI,412,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Healthcare,ICICI,56,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Shopping,IndusInd,78,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Transport,ICICI,86,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Healthcare,HDFC,43,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Other,Axis,110,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Shopping,Axis,79,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Entertainment,ICICI,82,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Other,PNB,113,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Fuel,Axis,33,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Fuel,IndusInd,28,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Healthcare,Axis,41,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Fuel,Yes Bank,133,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Fuel,PNB,40,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Other,HDFC,217,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Grocery,Yes Bank,144,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Utilities,SBI,17,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Fuel,ICICI,40,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Food,Axis,29,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Education,HDFC,10,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Food,IndusInd,103,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Education,PNB,5,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Fuel,Kotak,24,0,0.0,0.0,LOW RISK
+Delhi,P2P,Transport,Axis,92,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Healthcare,Kotak,12,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Shopping,HDFC,26,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Entertainment,SBI,21,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Education,ICICI,31,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Grocery,Axis,125,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Utilities,HDFC,8,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Shopping,Axis,67,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Other,ICICI,14,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Transport,PNB,94,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Utilities,IndusInd,6,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Shopping,ICICI,56,0,0.0,0.0,LOW RISK
+Telangana,P2P,Entertainment,Yes Bank,79,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Education,IndusInd,24,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Food,IndusInd,43,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Fuel,Yes Bank,111,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Education,PNB,22,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Education,Axis,1,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Food,IndusInd,11,0,0.0,0.0,LOW RISK
+Delhi,P2M,Grocery,Kotak,130,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Education,Yes Bank,28,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Education,PNB,62,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Food,Axis,55,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Healthcare,ICICI,7,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Transport,SBI,72,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Other,PNB,35,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Grocery,IndusInd,258,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Transport,ICICI,107,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Food,Axis,15,0,0.0,0.0,LOW RISK
+Telangana,P2P,Fuel,Yes Bank,92,0,0.0,0.0,LOW RISK
+Delhi,P2M,Other,IndusInd,90,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Entertainment,SBI,178,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Shopping,SBI,88,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Healthcare,ICICI,59,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Education,SBI,69,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Other,Yes Bank,66,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Shopping,ICICI,155,0,0.0,0.0,LOW RISK
+Delhi,P2P,Entertainment,IndusInd,90,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Food,HDFC,99,0,0.0,0.0,LOW RISK
+Telangana,P2P,Food,PNB,159,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Entertainment,HDFC,110,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Education,SBI,13,0,0.0,0.0,LOW RISK
+Delhi,P2M,Shopping,HDFC,173,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Other,HDFC,22,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Food,SBI,112,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Utilities,PNB,8,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Other,SBI,103,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Education,Yes Bank,14,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Fuel,SBI,100,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Transport,ICICI,112,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Shopping,Yes Bank,17,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Healthcare,PNB,5,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Grocery,HDFC,136,0,0.0,0.0,LOW RISK
+Telangana,P2M,Fuel,SBI,179,0,0.0,0.0,LOW RISK
+Telangana,P2P,Utilities,Kotak,73,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Grocery,SBI,55,0,0.0,0.0,LOW RISK
+Delhi,P2P,Healthcare,SBI,127,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Entertainment,Yes Bank,8,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Other,Yes Bank,90,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Healthcare,HDFC,82,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Transport,HDFC,36,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Food,Axis,158,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Utilities,ICICI,51,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Healthcare,ICICI,10,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Entertainment,Axis,71,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Entertainment,Kotak,44,0,0.0,0.0,LOW RISK
+Telangana,P2M,Food,IndusInd,126,0,0.0,0.0,LOW RISK
+Delhi,P2M,Grocery,Axis,195,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Grocery,HDFC,205,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Shopping,ICICI,15,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Entertainment,PNB,37,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Other,PNB,28,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Transport,Kotak,17,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Other,PNB,18,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Food,IndusInd,201,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Entertainment,IndusInd,11,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Utilities,PNB,5,0,0.0,0.0,LOW RISK
+Telangana,P2P,Utilities,HDFC,143,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Education,Yes Bank,2,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Healthcare,SBI,139,0,0.0,0.0,LOW RISK
+Delhi,P2M,Entertainment,Yes Bank,70,0,0.0,0.0,LOW RISK
+Delhi,P2P,Entertainment,Yes Bank,79,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Other,IndusInd,29,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Healthcare,Yes Bank,42,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Healthcare,HDFC,107,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Grocery,HDFC,81,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Healthcare,PNB,28,0,0.0,0.0,LOW RISK
+Delhi,P2P,Shopping,Yes Bank,157,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Fuel,HDFC,183,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Other,Kotak,77,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Food,Kotak,40,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Education,SBI,5,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Fuel,SBI,224,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Education,HDFC,53,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Shopping,PNB,197,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Education,Axis,28,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Transport,PNB,8,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Entertainment,Kotak,19,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Transport,IndusInd,22,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Shopping,HDFC,62,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Food,ICICI,170,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Fuel,Yes Bank,121,0,0.0,0.0,LOW RISK
+Delhi,P2P,Other,IndusInd,91,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Other,Yes Bank,8,0,0.0,0.0,LOW RISK
+Telangana,P2P,Transport,ICICI,103,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Utilities,SBI,37,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Entertainment,SBI,33,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Grocery,Axis,174,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Utilities,IndusInd,49,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Healthcare,Yes Bank,52,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Utilities,ICICI,80,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Grocery,Axis,166,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Entertainment,ICICI,13,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Transport,HDFC,134,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Transport,Kotak,6,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Other,ICICI,11,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Food,HDFC,64,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Grocery,Yes Bank,22,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Utilities,IndusInd,57,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Food,SBI,226,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Education,PNB,3,0,0.0,0.0,LOW RISK
+Telangana,P2M,Grocery,ICICI,167,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Transport,Yes Bank,11,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Fuel,Axis,54,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Transport,HDFC,27,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Utilities,ICICI,144,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Other,IndusInd,34,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Grocery,HDFC,30,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Shopping,Axis,126,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Grocery,SBI,92,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Shopping,HDFC,18,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Food,Kotak,35,0,0.0,0.0,LOW RISK
+Telangana,P2M,Entertainment,SBI,158,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Fuel,Kotak,74,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Shopping,IndusInd,206,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Fuel,HDFC,15,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Food,Kotak,12,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Education,IndusInd,32,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Other,HDFC,15,0,0.0,0.0,LOW RISK
+Delhi,P2M,Education,SBI,77,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Transport,ICICI,140,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Utilities,IndusInd,9,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Transport,IndusInd,60,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Fuel,Kotak,139,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Transport,IndusInd,9,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Education,ICICI,58,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Education,Axis,22,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Grocery,ICICI,85,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Utilities,Kotak,32,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Healthcare,Kotak,4,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Entertainment,Kotak,55,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Grocery,Axis,64,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Education,Axis,12,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Education,HDFC,8,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Fuel,ICICI,102,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Education,Kotak,26,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Education,Kotak,1,0,0.0,0.0,LOW RISK
+Delhi,P2M,Entertainment,SBI,175,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Fuel,PNB,11,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Other,SBI,161,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Fuel,PNB,101,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Transport,Yes Bank,10,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Healthcare,HDFC,71,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Shopping,Yes Bank,151,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Shopping,Yes Bank,129,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Transport,HDFC,13,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Healthcare,ICICI,7,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Transport,IndusInd,65,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Education,Axis,3,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Grocery,PNB,63,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Utilities,IndusInd,40,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Healthcare,Yes Bank,64,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Healthcare,ICICI,21,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Entertainment,IndusInd,71,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Utilities,IndusInd,29,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Healthcare,PNB,10,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Education,SBI,93,0,0.0,0.0,LOW RISK
+Delhi,P2P,Utilities,HDFC,172,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Shopping,Yes Bank,211,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Food,Axis,109,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Fuel,SBI,208,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Other,Kotak,14,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Utilities,HDFC,188,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Transport,PNB,8,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Transport,SBI,338,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Other,Axis,106,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Entertainment,Axis,97,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Other,IndusInd,75,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Shopping,IndusInd,80,0,0.0,0.0,LOW RISK
+Telangana,P2M,Education,SBI,60,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Fuel,HDFC,19,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Food,Axis,15,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Entertainment,HDFC,7,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Healthcare,Kotak,1,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Grocery,IndusInd,90,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Entertainment,ICICI,22,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Education,Kotak,5,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Transport,PNB,76,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Transport,Kotak,11,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Shopping,Axis,13,0,0.0,0.0,LOW RISK
+Telangana,P2M,Shopping,Yes Bank,89,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Healthcare,Yes Bank,64,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Fuel,Kotak,25,0,0.0,0.0,LOW RISK
+Delhi,P2P,Shopping,HDFC,214,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Other,Axis,10,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Healthcare,HDFC,69,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Fuel,ICICI,47,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Other,PNB,81,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Utilities,ICICI,17,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Utilities,IndusInd,117,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Utilities,SBI,177,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Transport,ICICI,54,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Food,HDFC,189,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Utilities,Yes Bank,12,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Shopping,HDFC,145,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Shopping,PNB,6,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Entertainment,PNB,6,0,0.0,0.0,LOW RISK
+Delhi,P2P,Grocery,IndusInd,243,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Education,SBI,24,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Other,ICICI,10,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Other,Axis,90,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Education,Axis,8,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Education,HDFC,7,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Grocery,Kotak,26,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Entertainment,Axis,15,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Entertainment,IndusInd,47,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Utilities,IndusInd,69,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Healthcare,HDFC,13,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Fuel,SBI,35,0,0.0,0.0,LOW RISK
+Delhi,P2P,Other,ICICI,144,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Education,Yes Bank,42,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Shopping,IndusInd,35,0,0.0,0.0,LOW RISK
+Telangana,P2P,Education,ICICI,36,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Grocery,ICICI,31,0,0.0,0.0,LOW RISK
+Telangana,P2P,Utilities,SBI,226,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Shopping,Kotak,11,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Grocery,HDFC,36,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Entertainment,Kotak,36,0,0.0,0.0,LOW RISK
+Telangana,P2M,Transport,ICICI,85,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Shopping,ICICI,37,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Shopping,Axis,87,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Other,ICICI,123,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Healthcare,HDFC,29,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Shopping,HDFC,25,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Transport,Yes Bank,94,0,0.0,0.0,LOW RISK
+Telangana,P2P,Healthcare,Kotak,43,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Utilities,Yes Bank,64,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Education,PNB,14,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Education,PNB,33,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Utilities,SBI,190,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Other,Axis,46,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Utilities,IndusInd,154,0,0.0,0.0,LOW RISK
+Delhi,P2M,Grocery,HDFC,276,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Fuel,SBI,72,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Other,Yes Bank,14,0,0.0,0.0,LOW RISK
+Telangana,P2P,Education,PNB,34,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Entertainment,Yes Bank,49,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Utilities,ICICI,12,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Grocery,HDFC,281,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Grocery,Yes Bank,58,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Entertainment,Axis,22,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Fuel,PNB,9,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Shopping,HDFC,153,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Utilities,PNB,30,0,0.0,0.0,LOW RISK
+Telangana,P2M,Utilities,Axis,72,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Transport,Yes Bank,45,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Shopping,SBI,257,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Entertainment,Kotak,6,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Fuel,IndusInd,40,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Shopping,Axis,72,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Transport,Yes Bank,8,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Utilities,IndusInd,96,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Transport,Kotak,10,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Education,Axis,17,0,0.0,0.0,LOW RISK
+Delhi,P2M,Grocery,ICICI,190,0,0.0,0.0,LOW RISK
+Delhi,P2M,Other,Kotak,71,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Education,ICICI,12,0,0.0,0.0,LOW RISK
+Delhi,P2P,Healthcare,Yes Bank,60,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Education,PNB,6,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Entertainment,SBI,206,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Education,PNB,30,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Fuel,HDFC,101,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Grocery,PNB,179,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Education,ICICI,6,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Grocery,HDFC,211,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Transport,Axis,6,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Food,IndusInd,68,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Fuel,IndusInd,11,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Food,Kotak,9,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Transport,PNB,130,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Utilities,Axis,32,0,0.0,0.0,LOW RISK
+Telangana,P2P,Education,Yes Bank,28,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Transport,Kotak,6,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Other,HDFC,67,0,0.0,0.0,LOW RISK
+Telangana,P2M,Fuel,PNB,77,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Food,Yes Bank,19,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Shopping,IndusInd,200,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Grocery,Yes Bank,73,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Other,Yes Bank,43,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Healthcare,IndusInd,6,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Entertainment,ICICI,34,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Transport,Axis,29,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Fuel,Yes Bank,88,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Education,HDFC,25,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Other,SBI,339,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Utilities,Kotak,24,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Entertainment,IndusInd,68,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Other,SBI,256,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Transport,IndusInd,19,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Shopping,SBI,21,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Fuel,HDFC,91,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Fuel,ICICI,134,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Transport,Yes Bank,35,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Fuel,Axis,77,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Education,SBI,12,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Grocery,Kotak,14,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Shopping,Yes Bank,12,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Other,PNB,101,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Grocery,ICICI,29,0,0.0,0.0,LOW RISK
+Telangana,P2P,Education,Axis,26,0,0.0,0.0,LOW RISK
+Delhi,P2P,Fuel,HDFC,160,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Other,ICICI,18,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Transport,HDFC,13,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Other,Yes Bank,28,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Education,PNB,29,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Education,IndusInd,5,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Healthcare,SBI,22,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Food,HDFC,118,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Transport,PNB,73,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Fuel,Kotak,83,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Fuel,PNB,114,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Grocery,Yes Bank,32,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Other,Axis,94,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Entertainment,ICICI,101,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Grocery,Kotak,20,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Shopping,ICICI,54,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Shopping,Kotak,21,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Other,Kotak,12,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Utilities,SBI,80,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Utilities,Kotak,9,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Entertainment,Yes Bank,21,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Transport,SBI,151,0,0.0,0.0,LOW RISK
+Delhi,P2P,Entertainment,PNB,95,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Bill Payment,Healthcare,Kotak,17,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Food,Axis,57,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Healthcare,SBI,112,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Utilities,HDFC,64,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Healthcare,Yes Bank,70,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Shopping,HDFC,190,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Transport,IndusInd,5,0,0.0,0.0,LOW RISK
+Telangana,Bill Payment,Healthcare,PNB,16,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Grocery,IndusInd,42,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Healthcare,Yes Bank,38,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Food,ICICI,19,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Entertainment,PNB,40,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Grocery,Kotak,267,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Shopping,Axis,105,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Education,Yes Bank,3,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Utilities,Kotak,92,0,0.0,0.0,LOW RISK
+Delhi,P2P,Entertainment,Axis,91,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Transport,Axis,69,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Fuel,Yes Bank,37,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Fuel,Yes Bank,109,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Transport,HDFC,9,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Shopping,Yes Bank,38,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Healthcare,IndusInd,4,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Transport,PNB,55,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Fuel,HDFC,61,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Entertainment,IndusInd,138,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Utilities,ICICI,27,0,0.0,0.0,LOW RISK
+Delhi,P2M,Transport,IndusInd,73,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Food,ICICI,231,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Fuel,Kotak,61,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Transport,HDFC,89,0,0.0,0.0,LOW RISK
+Maharashtra,Bill Payment,Utilities,Kotak,48,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Other,ICICI,101,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Utilities,Yes Bank,15,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Entertainment,HDFC,12,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2P,Grocery,ICICI,199,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Shopping,SBI,31,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Healthcare,Axis,21,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Transport,SBI,30,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Utilities,HDFC,190,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Food,SBI,268,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Utilities,HDFC,164,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Transport,Yes Bank,5,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Transport,SBI,26,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Entertainment,SBI,31,0,0.0,0.0,LOW RISK
+West Bengal,P2M,Healthcare,HDFC,58,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2M,Food,SBI,417,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Entertainment,IndusInd,107,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Healthcare,PNB,7,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Food,SBI,148,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Food,SBI,49,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Utilities,Kotak,57,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Food,SBI,133,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Recharge,Education,Axis,3,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Healthcare,SBI,91,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Utilities,Axis,4,0,0.0,0.0,LOW RISK
+Delhi,Recharge,Fuel,Yes Bank,7,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Education,SBI,112,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Transport,ICICI,82,0,0.0,0.0,LOW RISK
+Karnataka,Bill Payment,Grocery,Axis,101,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Entertainment,HDFC,20,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Education,HDFC,14,0,0.0,0.0,LOW RISK
+Maharashtra,P2M,Healthcare,PNB,76,0,0.0,0.0,LOW RISK
+Tamil Nadu,Bill Payment,Education,Kotak,8,0,0.0,0.0,LOW RISK
+Gujarat,Recharge,Food,PNB,19,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Grocery,Kotak,36,0,0.0,0.0,LOW RISK
+West Bengal,P2P,Transport,SBI,181,0,0.0,0.0,LOW RISK
+Andhra Pradesh,P2M,Shopping,HDFC,103,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Education,Kotak,5,0,0.0,0.0,LOW RISK
+Karnataka,Recharge,Utilities,PNB,10,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2M,Grocery,SBI,428,0,0.0,0.0,LOW RISK
+Karnataka,P2M,Other,HDFC,168,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Fuel,ICICI,8,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Education,ICICI,7,0,0.0,0.0,LOW RISK
+Rajasthan,Bill Payment,Transport,Axis,24,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Healthcare,HDFC,69,0,0.0,0.0,LOW RISK
+Rajasthan,Recharge,Grocery,Yes Bank,21,0,0.0,0.0,LOW RISK
+Telangana,Recharge,Other,PNB,7,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Utilities,Yes Bank,58,0,0.0,0.0,LOW RISK
+West Bengal,Bill Payment,Transport,Axis,24,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Grocery,PNB,24,0,0.0,0.0,LOW RISK
+Maharashtra,P2P,Fuel,HDFC,261,0,0.0,0.0,LOW RISK
+Uttar Pradesh,P2P,Healthcare,HDFC,86,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Transport,Kotak,12,0,0.0,0.0,LOW RISK
+Gujarat,P2P,Other,Yes Bank,81,0,0.0,0.0,LOW RISK
+Karnataka,P2P,Healthcare,Kotak,44,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Entertainment,PNB,11,0,0.0,0.0,LOW RISK
+Gujarat,Bill Payment,Transport,SBI,57,0,0.0,0.0,LOW RISK
+Rajasthan,P2P,Education,IndusInd,29,0,0.0,0.0,LOW RISK
+Delhi,P2M,Healthcare,Axis,51,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Grocery,ICICI,34,0,0.0,0.0,LOW RISK
+West Bengal,Recharge,Fuel,SBI,26,0,0.0,0.0,LOW RISK
+Delhi,Bill Payment,Utilities,ICICI,37,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Entertainment,Axis,87,0,0.0,0.0,LOW RISK
+Tamil Nadu,Recharge,Healthcare,IndusInd,7,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Utilities,Kotak,20,0,0.0,0.0,LOW RISK
+Maharashtra,Recharge,Fuel,IndusInd,18,0,0.0,0.0,LOW RISK
+Andhra Pradesh,Bill Payment,Entertainment,IndusInd,26,0,0.0,0.0,LOW RISK
+Uttar Pradesh,Recharge,Healthcare,IndusInd,6,0,0.0,0.0,LOW RISK
+Tamil Nadu,P2P,Transport,PNB,92,0,0.0,0.0,LOW RISK
+Rajasthan,P2M,Shopping,Kotak,63,0,0.0,0.0,LOW RISK
+Gujarat,P2M,Other,Kotak,51,0,0.0,0.0,LOW RISK
